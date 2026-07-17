@@ -1,0 +1,416 @@
+{
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "slogan": "Beauty trends — tips, inspiration, and secrets to glow every day"
+    },
+    "search": {
+      "placeholder": "Search posts…",
+      "aria": "Search posts"
+    },
+    "categories": {
+      "hair": "Hair",
+      "trends": "Trends",
+      "care": "Care",
+      "nail": "Nails",
+      "service": "Services",
+      "tips": "Tips"
+    },
+    "trending": {
+      "title": "Trending now",
+      "sectionAria": "Trending posts",
+      "prevAria": "Previous posts",
+      "nextAria": "Next posts"
+    },
+    "featured": {
+      "justNow": "Just now",
+      "shareAria": "Share post: {title}",
+      "sidebarCarouselAria": "Featured categories — swipe horizontally",
+      "sidebar": {
+        "trends": "Beauty trends",
+        "care": "Skincare & care",
+        "nail": "Nails & design",
+        "hair": "Hair & styling",
+        "tips": "Expert tips"
+      }
+    },
+    "video": {
+      "title": "Video",
+      "sectionAria": "Beauty videos",
+      "playlist": {
+        "item1": "At-home hair care — salon secrets",
+        "item2": "Nail art trends to try this season",
+        "item3": "Five-step spa skincare routine",
+        "item4": "Quick weekend date-night hairstyles",
+        "item5": "Tips for long-lasting vibrant hair color",
+        "item6": "Time-saving beauty combo experience"
+      }
+    },
+    "topics": {
+      "sectionAria": "Posts by topic",
+      "viewAll": "See more",
+      "trends": {
+        "title": "Beauty trends",
+        "categoryLabel": "Beauty trends",
+        "description": "Hair, nail, makeup, and style trends recommended by salons and experts for this season.",
+        "articles": {
+          "a1": {
+            "title": "Spring balayage — soft tones for a natural bright look",
+            "description": "Balayage shades that suit Vietnamese skin tones and how to keep color fresh after salon visits."
+          },
+          "a2": {
+            "title": "Glass skin in 2026 — glow without filters",
+            "description": "Skincare steps and spa treatments for smooth, hydrated, light-reflecting skin."
+          },
+          "a3": {
+            "title": "Hot gradient nails — elegant color blends for any occasion",
+            "description": "Easy gradient combos that work for office days and weekend outings."
+          },
+          "a4": {
+            "title": "Face-framing layers — pick the right cut for your face shape",
+            "description": "Layer suggestions for round, long, and square faces plus salon cutting tips."
+          }
+        }
+      },
+      "care": {
+        "title": "Care & spa",
+        "categoryLabel": "Care & spa",
+        "description": "Skin, hair, and spa wellness tips — from home routines to trusted in-salon combos.",
+        "articles": {
+          "a1": {
+            "title": "Brightening evening routine — five easy nightly steps",
+            "description": "Cleanse, tone, serum, and moisturize in the right order after spa treatments."
+          },
+          "a2": {
+            "title": "Weekend spa combos to recharge at a nearby salon",
+            "description": "Combine massage, facial, and nourishing hair wash in one relaxing session."
+          },
+          "a3": {
+            "title": "Oily skin in hot weather — stay matte without dryness",
+            "description": "Products and habits that balance oily skin without irritation."
+          },
+          "a4": {
+            "title": "At-home hydrating masks — support after pro treatments",
+            "description": "How to choose masks and how often to use them for your skin type."
+          }
+        }
+      },
+      "nail": {
+        "title": "Nails & styling",
+        "categoryLabel": "Nails & styling",
+        "description": "Nail art, gel, and hand-care guides — durable designs for everyday life.",
+        "articles": {
+          "a1": {
+            "title": "Minimal office nail art — polished without being loud",
+            "description": "Single-color designs, fine lines, and subtle shimmer for the workplace."
+          },
+          "a2": {
+            "title": "Long-lasting gel nails — choosing salons and aftercare",
+            "description": "What to look for in gel technique and how to protect nails between visits."
+          },
+          "a3": {
+            "title": "Nail + hand-care combo — save time in one appointment",
+            "description": "Benefits of booking cuticle care, hydration, and gel polish together."
+          },
+          "a4": {
+            "title": "Weekend nail looks — bold colors for special nights out",
+            "description": "Red, pink, and chrome finishes for parties and photos."
+          }
+        }
+      },
+      "pinned": {
+        "title": "Featured",
+        "sectionAria": "Pinned featured posts",
+        "carouselAria": "Featured posts carousel",
+        "item1": {
+          "title": "How to choose a haircut that flatters your face shape"
+        },
+        "item2": {
+          "title": "Standout summer hair color trends"
+        },
+        "item3": {
+          "title": "Minimal yet elegant nail design ideas"
+        }
+      }
+    },
+    "categoryPage": {
+      "breadcrumbAria": "Blog category navigation",
+      "sectionAria": "Posts in category",
+      "hair": {
+        "description": "Hair guides — cuts, color, styling, and at-home care. Trend picks and tips to keep hair healthy after every salon visit.",
+        "articles": {
+          "a1": {
+            "title": "2026 layered cuts — light, face-flattering styles",
+            "description": "Length and fringe suggestions for each face shape, plus what to ask for at the salon."
+          },
+          "a2": {
+            "title": "Natural balayage — soft tones for dark and brown hair",
+            "description": "How to pick balayage shades that suit your skin tone and keep color vibrant longer."
+          },
+          "a3": {
+            "title": "Salon conditioning washes — when to book regularly",
+            "description": "Benefits of deep conditioning packages and how often each hair type needs them."
+          },
+          "a4": {
+            "title": "15-minute hairstyles — ready to head out fast",
+            "description": "Simple blow-dry and brush steps for volume without a long routine."
+          },
+          "a5": {
+            "title": "At-home care for colored hair — color and shine",
+            "description": "Products and habits that reduce frizz and slow color fade."
+          },
+          "a6": {
+            "title": "Best styles for round faces — stylist picks",
+            "description": "Long layers, side bangs, and volume tricks to balance a round face."
+          },
+          "a7": {
+            "title": "Natural beach waves — soft curls that look effortless",
+            "description": "Large-barrel curling and diffused drying for waves that last all day."
+          },
+          "a8": {
+            "title": "Curtain bangs — an easy trend for every age",
+            "description": "How to cut and style curtain bangs to frame the face and eyes."
+          },
+          "a9": {
+            "title": "Repairing damaged hair after color — salon treatments",
+            "description": "Keratin masks and deep conditioning to reduce breakage after chemicals."
+          },
+          "a10": {
+            "title": "Ash hair color for deeper skin tones — pick the right level",
+            "description": "Cool ash tones that look polished without washing out your complexion."
+          },
+          "a11": {
+            "title": "How to wash hair properly — less shedding, healthier scalp",
+            "description": "Water temperature, scalp massage, and conditioner timing matter."
+          },
+          "a12": {
+            "title": "Choosing shampoo by scalp type — oily, dry, or sensitive",
+            "description": "Product picks and wash frequency for each scalp condition."
+          }
+        }
+      },
+      "trends": {
+        "articles": {
+          "a5": {
+            "title": "Clean girl makeup 2026 — dewy skin, natural lips",
+            "description": "Sheer base, cream blush, and soft highlight for an all-day fresh look."
+          },
+          "a6": {
+            "title": "Brow lamination — shaped brows for weeks",
+            "description": "Salon lamination steps and aftercare to keep brows in place."
+          },
+          "a7": {
+            "title": "Neo-classic French manicure — thin white tips",
+            "description": "French tip twists for both office days and weekend events."
+          },
+          "a8": {
+            "title": "Soft glam for weddings — sparkle without overload",
+            "description": "Soft smoky eyes, warm blush, and nude rose lips for bridal parties."
+          },
+          "a9": {
+            "title": "TikTok hair hacks worth trying — and what to skip",
+            "description": "Filter viral tips for safety before DIY or bringing them to the salon."
+          },
+          "a10": {
+            "title": "Berry lip colors for fall — berry, plum, and wine",
+            "description": "Berry shades that suit warm and cool undertones in cooler weather."
+          },
+          "a11": {
+            "title": "Body glow skincare — smooth, luminous skin below the neck",
+            "description": "Exfoliation, body moisturizer, and oils for a healthy sheen."
+          },
+          "a12": {
+            "title": "Hot hair accessories and piercings — small details, big impact",
+            "description": "Rhinestone clips, satin ties, and ear cuffs with low ponytails."
+          }
+        }
+      },
+      "care": {
+        "articles": {
+          "a5": {
+            "title": "Body exfoliation done right — smooth without peeling",
+            "description": "Scrub frequency and gentle grains for dry or sensitive skin."
+          },
+          "a6": {
+            "title": "Daily sunscreen — the step you cannot skip",
+            "description": "Broad-spectrum SPF, reapplication, and makeup-friendly formulas."
+          },
+          "a7": {
+            "title": "Spa peel treatments — when they make sense",
+            "description": "Light vs deep peels, downtime, and post-treatment care."
+          },
+          "a8": {
+            "title": "Facial massage for stress relief — 10 minutes at the salon",
+            "description": "Lymphatic massage techniques to relax and refresh tired skin."
+          },
+          "a9": {
+            "title": "Sensitive skin in cold weather — less redness and dryness",
+            "description": "Gentle cleansers, richer creams, and avoiding overly hot rinse water."
+          },
+          "a10": {
+            "title": "Vitamin C serum — how to use without irritation",
+            "description": "When to apply, how to store, and pairing with morning SPF."
+          },
+          "a11": {
+            "title": "Safe brightening treatments at spas — how to choose",
+            "description": "Check ingredients, hygiene standards, and realistic outcome expectations."
+          },
+          "a12": {
+            "title": "Sleep habits for better skin — overnight recovery",
+            "description": "Enough rest supports repair; pair with night cream and less screen time."
+          }
+        }
+      },
+      "nail": {
+        "articles": {
+          "a5": {
+            "title": "French ombre nails — soft gradients, elegant finish",
+            "description": "White-to-pink or nude-to-peach gradients suited for the office."
+          },
+          "a6": {
+            "title": "Nail recovery after gel removal — 2–3 week routine",
+            "description": "Cuticle oil, nourishing cream, and polish breaks to harden nails."
+          },
+          "a7": {
+            "title": "Floral nail art — light designs for spring and summer",
+            "description": "Tiny pastel florals on sheer bases that match bright outfits."
+          },
+          "a8": {
+            "title": "Chrome and mirror nails — shine under the lights",
+            "description": "Chrome finishes need solid base prep and protective top coat."
+          },
+          "a9": {
+            "title": "Pedicure + nail art combo — hands and feet in sync",
+            "description": "Book one session for both to cut waiting time."
+          },
+          "a10": {
+            "title": "Seasonal nail colors — spring pink, summer coral, autumn brown",
+            "description": "A color guide by season and common wardrobe palettes."
+          },
+          "a11": {
+            "title": "Press-on nails at home — fast fix for busy days",
+            "description": "Secure application, sizing tips, and pairing with hand jewelry."
+          },
+          "a12": {
+            "title": "Make nail art last longer — avoid early chipping",
+            "description": "Gloves for chores, cuticle care, and limiting harsh chemical contact."
+          }
+        }
+      },
+      "service": {
+        "description": "Explore salon beauty services — value combos, online booking, and quality experiences near you.",
+        "articles": {
+          "a1": {
+            "title": "Weekend spa combo — recharge in one session",
+            "description": "Massage, skincare, and conditioning wash suggestions in a single appointment."
+          },
+          "a2": {
+            "title": "Book beauty appointments online — flexible and convenient",
+            "description": "How to pick services, time slots, and confirm bookings on Onnice."
+          },
+          "a3": {
+            "title": "Trusted salons near you — quick evaluation tips",
+            "description": "Check reviews, real photos, and pricing before your first visit."
+          },
+          "a4": {
+            "title": "Hair + nails combo — save time in one afternoon",
+            "description": "Why styling and gel nails in one visit works for busy schedules."
+          },
+          "a5": {
+            "title": "Premium service experience — when it is worth it",
+            "description": "How standard and premium packages differ in time, products, and results."
+          },
+          "a6": {
+            "title": "Salon memberships — are they worth signing up",
+            "description": "Compare member perks, discounts, and long-term usage commitments."
+          },
+          "a7": {
+            "title": "At-home vs in-salon services — choose by need",
+            "description": "Trade-offs in cost, quality, and convenience for each format."
+          },
+          "a8": {
+            "title": "Group bookings — beauty outings with friends",
+            "description": "How to reserve consecutive slots and pick group-friendly combos."
+          },
+          "a9": {
+            "title": "VIP guest care at salons — what to expect",
+            "description": "Private space, assigned stylists, and perks bundled with VIP tiers."
+          },
+          "a10": {
+            "title": "Comparing service prices by area — know before you book",
+            "description": "Reference pricing by district and salon tier from casual to luxury."
+          },
+          "a11": {
+            "title": "Seasonal beauty packages — Tet, summer, year-end deals",
+            "description": "Track seasonal campaigns to grab better combo pricing."
+          },
+          "a12": {
+            "title": "Cancel and reschedule policies — rights every guest should know",
+            "description": "Deposits, time changes, and how far ahead to notify the salon."
+          }
+        }
+      },
+      "tips": {
+        "description": "Practical tips for booking, choosing salons, and getting the most from beauty services — from the community and pros.",
+        "articles": {
+          "a1": {
+            "title": "First-time salon tips — feel confident on arrival",
+            "description": "Review real photos, read feedback, and prepare questions before booking."
+          },
+          "a2": {
+            "title": "Pre-appointment checklist — five minutes to prepare",
+            "description": "Arrive on time, bring reference photos, and mention allergies for a smooth visit."
+          },
+          "a3": {
+            "title": "How to review service quality — useful feedback for salons",
+            "description": "Be specific about technique, attitude, and ambiance after each visit."
+          },
+          "a4": {
+            "title": "Save on beauty spending — combos and off-peak slots",
+            "description": "Track promos, book quieter hours, and pick combos that match your needs."
+          },
+          "a5": {
+            "title": "Share salon experiences — help others choose wisely",
+            "description": "Detailed reviews on service, price, and results make decisions easier."
+          },
+          "a6": {
+            "title": "How much to tip at salons — by service type",
+            "description": "Reference tip ranges for cuts, nails, and spa visits."
+          },
+          "a7": {
+            "title": "What to bring to a nail appointment — a short checklist",
+            "description": "Reference photos, mask, charger, and mobile wallet."
+          },
+          "a8": {
+            "title": "Questions to ask your stylist before a haircut",
+            "description": "Length, upkeep, and products suited to your hair."
+          },
+          "a9": {
+            "title": "When you are unhappy with a service — give useful feedback",
+            "description": "Speak up at the salon and use support channels for faster resolution."
+          },
+          "a10": {
+            "title": "Beauty maintenance schedule — how often for each service",
+            "description": "Suggested intervals for cuts, gel nails, and facials."
+          },
+          "a11": {
+            "title": "Taking clear before/after photos — document results well",
+            "description": "Natural light and the same angle make comparisons and reviews accurate."
+          },
+          "a12": {
+            "title": "Loyalty points and member perks — use them fully",
+            "description": "Track points, redeem vouchers, and stack seasonal promotions."
+          }
+        }
+      }
+    },
+    "categoriesSheet": {
+      "titleSr": "Post categories",
+      "logoAlt": "Onnice",
+      "menuAria": "Open post categories",
+      "moreAria": "View more categories",
+      "close": "Close",
+      "empty": "No post categories yet."
+    }
+  }
+}
