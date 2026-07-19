@@ -110,6 +110,57 @@ class AuthNotifier extends Notifier<AuthState> {
     state = state.copyWith(clearSession: true, clearError: true);
   }
 
+  Future<void> register({
+    required String email,
+    required String otpId,
+    required String code,
+  }) async {
+    state = state.copyWith(isLoading: true, clearError: true);
+    try {
+      final api = await _api;
+      final result = await api.register(
+        email: email,
+        otpId: otpId,
+        code: code,
+      );
+      await _persistSession(result);
+      state = state.copyWith(session: result, isLoading: false, clearError: true);
+    } on ApiException catch (e) {
+      state = state.copyWith(
+        isLoading: false,
+        errorCode: e.errorCode ?? 'REGISTER_FAILED',
+      );
+    } catch (_) {
+      state = state.copyWith(isLoading: false, errorCode: 'REGISTER_FAILED');
+    }
+  }
+
+  Future<void> quickSetupProfile({
+    required String firstName,
+    required String lastName,
+    String? password,
+  }) async {
+    state = state.copyWith(isLoading: true, clearError: true);
+    try {
+      final api = await _api;
+      await api.quickSetupProfile(
+        CustomerProfileQuickSetupRequest(
+          firstName: firstName,
+          lastName: lastName,
+          password: password,
+        ),
+      );
+      state = state.copyWith(isLoading: false, clearError: true);
+    } on ApiException catch (e) {
+      state = state.copyWith(
+        isLoading: false,
+        errorCode: e.errorCode ?? 'SETUP_FAILED',
+      );
+    } catch (_) {
+      state = state.copyWith(isLoading: false, errorCode: 'SETUP_FAILED');
+    }
+  }
+
   Future<void> _persistSession(CustomerAuthLoginResult result) async {
     await _sessionStorage.saveSession(result);
   }

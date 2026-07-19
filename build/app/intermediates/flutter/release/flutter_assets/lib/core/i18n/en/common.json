@@ -1,0 +1,251 @@
+{
+  "app": {
+    "name": "Onice User"
+  },
+  "metadata": {
+    "title": "Onnice",
+    "titleTemplate": "%s | Onnice",
+    "description": "Find beauty services, pick trusted salons, and book nail, spa, and skincare appointments online with Onnice.",
+    "keywordsCsv": "beauty booking, nail salon, spa booking, Onnice, book appointment online, salon finder",
+    "ogImageAlt": "Onnice — beauty booking"
+  },
+  "profilePage": {
+    "title": "Profile",
+    "headerAria": "Your profile page",
+    "logout": "Log out",
+    "explore": "Explore",
+    "customerMenuAria": "Customer account menu",
+    "tabsNavAria": "Profile tabs navigation",
+    "tabs": {
+      "overview": "Activity",
+      "bookingHistory": "Booking history",
+      "account": "Account"
+    },
+    "overview": {
+      "pendingBookings": {
+        "title": "Upcoming bookings",
+        "fieldServiceCount": "Services",
+        "fieldStaff": "Staff",
+        "fieldBookedAt": "Booked on",
+        "fieldArrivalAt": "Visit date",
+        "staffUnassigned": "Not assigned",
+        "serviceCountValue": "{count} services",
+        "viewDetailAria": "View booking details {code}",
+        "status": {
+          "pending_confirmation": "Awaiting confirmation",
+          "confirmed": "Confirmed, awaiting visit"
+        },
+        "empty": "No upcoming bookings.",
+        "exploreNow": "Explore now"
+      },
+      "recentInteractions": {
+        "title": "Recent interactions",
+        "empty": "No viewed or liked activity yet.",
+        "paginationAria": "Recent interactions pagination",
+        "pageLabel": "Page {page} / {pageCount}",
+        "prev": "Previous page",
+        "next": "Next page"
+      }
+    },
+    "bookingDetail": {
+      "title": "Appointment details",
+      "closeAria": "Close appointment details"
+    },
+    "bookingHistory": {
+      "title": "Booking history",
+      "totalLabel": "{count} appointments",
+      "empty": "No appointments yet.",
+      "exploreNow": "Explore now",
+      "fieldServiceCount": "Services",
+      "fieldStaff": "Staff",
+      "fieldBookedAt": "Booked on",
+      "fieldArrivalAt": "Visit date",
+      "staffUnassigned": "Not assigned",
+      "serviceCountValue": "{count} services",
+      "viewDetailAria": "View appointment details {code}",
+      "paginationAria": "Booking history pagination",
+      "pageLabel": "Page {page} / {pageCount}",
+      "prev": "Previous page",
+      "next": "Next page",
+      "status": {
+        "pending_confirmation": "Awaiting confirmation",
+        "confirmed": "Confirmed",
+        "checked_in": "Checked in",
+        "in_progress": "In progress",
+        "checked_out": "Checked out",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "no_show": "No-show"
+      }
+    },
+    "account": {
+      "subTabsNavAria": "Account section navigation",
+      "subTabs": {
+        "info": "Information",
+        "password": "Password"
+      },
+      "info": {
+        "code": "Customer code",
+        "codePlaceholder": "—",
+        "loginEmail": "Login email",
+        "loginEmailPlaceholder": "—",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "phone": "Phone number",
+        "phoneCode": "Country code",
+        "phonePlaceholder": "Not set",
+        "address": "Address",
+        "birthday": "Birthday",
+        "birthdayDay": "Day",
+        "birthdayMonth": "Month",
+        "birthdayYear": "Year",
+        "birthdayYearOptional": "Year (optional)",
+        "gender": "Gender",
+        "genderOptions": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other",
+          "undisclosed": "Prefer not to say"
+        },
+        "save": "Save",
+        "savedMessage": "Account information saved.",
+        "errorFirstNameRequired": "Please enter your first name.",
+        "errorLastNameRequired": "Please enter your last name.",
+        "errorSaveFailed": "Could not save your information. Please try again."
+      },
+      "password": {
+        "currentPassword": "Current password",
+        "newPassword": "New password",
+        "confirmPassword": "Confirm new password",
+        "save": "Save",
+        "createPassword": "Create password",
+        "savedMessage": "Password saved.",
+        "createdMessage": "Password created.",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "errorCurrentRequired": "Please enter your current password.",
+        "errorNewRequired": "Please enter a new password.",
+        "errorConfirmMismatch": "New password and confirmation do not match.",
+        "errorSaveFailed": "Could not save password. Please try again."
+      }
+    }
+  },
+  "button": {
+    "startBooking": "Start booking",
+    "lookupBooking": "Look up booking"
+  },
+  "locale": {
+    "pickerAria": "Choose language",
+    "optionVi": "Tiếng Việt",
+    "optionEn": "English"
+  },
+  "header": {
+    "account": "Account",
+    "blog": "Blog",
+    "exploreLocations": "Explore locations"
+  },
+  "searchLocation": {
+    "placeholder": "Where?",
+    "permissionTitle": "Location access",
+    "permissionBody": "Turn on location to quickly find services near you and available time slots.",
+    "enableButton": "Enable location access",
+    "enableButtonLoading": "Getting location…",
+    "selectRegionButton": "Select area",
+    "selectProvinceLabel": "Select province / city",
+    "selectProvincePlaceholder": "— Select province —",
+    "provincesLoading": "Loading provinces…",
+    "provincesLoadError": "Could not load provinces. Please try again.",
+    "clearProvinceAria": "Clear selected area",
+    "locationActiveTitle": "Current location",
+    "locationActiveBody": "Using your device location to suggest nearby services.",
+    "deniedMessage": "Location access is blocked. Enable it in your browser settings, then try again.",
+    "unavailableMessage": "Could not get your current location. Try again or select an area manually.",
+    "unsupportedMessage": "Your browser does not support location sharing."
+  },
+  "searchService": {
+    "placeholderService": "Search services",
+    "placeholderShop": "Search salons",
+    "placeholderBoth": "Search by specialist, service, brand",
+    "recentSearchesTitle": "Recent searches",
+    "searchTrendsTitle": "Search trends",
+    "trendGroupBrand": "Brand",
+    "trendGroupService": "Service",
+    "trendGroupStaff": "Staff",
+    "trendSelectAria": "Search trend: {keyword}",
+    "recentSearchSample": "Hair care",
+    "popularServicesTitle": "Popular services",
+    "dialogPanelAria": "Suggestions for brands, services, and specialists",
+    "tabBrand": "Brand",
+    "tabService": "Service",
+    "tabStaff": "Specialist",
+    "tabAll": "All",
+    "tabListAria": "Filter suggestions by category",
+    "sectionLocations": "Locations",
+    "sectionServices": "Services",
+    "sectionStaff": "Specialists",
+    "sectionViewMore": "View more",
+    "suggestionsTitle": "Suggestions",
+    "suggestionsEmpty": "No matching suggestions.",
+    "suggestionsLoading": "Loading suggestions…",
+    "recentSelectAria": "Search again: {query}",
+    "searchNow": "Search now",
+    "searchNowAria": "Search with the entered keyword",
+    "clearRecentSearches": "Clear",
+    "clearRecentSearchesAria": "Clear recent search history",
+    "clearQueryAria": "Clear search keyword"
+  },
+  "footerLegal": {
+    "sectionAria": "Legal information",
+    "brandTagline": "Trust builds our brand",
+    "businessLicense": "Business license no.: "
+  },
+  "mobileFooterTab": {
+    "home": "Home",
+    "services": "Services",
+    "explore": "Explore",
+    "locations": "Locations",
+    "blog": "Blog",
+    "account": "Account",
+    "book": "Book",
+    "appointments": "Appointments"
+  },
+  "search": {
+    "resultsHeading": "Search results",
+    "queryFallback": "All",
+    "totalSectionsLabel": "Found",
+    "sectionBranches": "Salons",
+    "sectionServices": "Services",
+    "sectionStaff": "Specialists",
+    "tabBranches": "Locations",
+    "tabServices": "Services",
+    "tabStaff": "Specialists",
+    "tabAll": "All",
+    "tabListAria": "Filter results by category",
+    "tabEmpty": "No results in this category yet.",
+    "staffAtBranch": "At {branch}",
+    "viewBranch": "View salon",
+    "viewService": "View service",
+    "sectionViewMore": "View more",
+    "loading": "Loading results…",
+    "loadError": "Could not load search results. Please try again.",
+    "emptyQuery": "Enter a keyword and press Search to see results.",
+    "provinceBrowseTitle": "Salons in {province}",
+    "demoNotice": "Demo data — not connected to API yet."
+  },
+  "termsUsePage": {
+    "title": "Terms of Use"
+  },
+  "privacyPolicyPage": {
+    "title": "Privacy Policy"
+  },
+  "termsServicePage": {
+    "title": "Terms of Service"
+  },
+  "legalPages": {
+    "relatedTitle": "Related",
+    "relatedNavAria": "Related legal pages",
+    "privacyPolicy": "Privacy Policy",
+    "termsService": "Terms of Service",
+    "termsUse": "Terms of Use"
+  }
+}

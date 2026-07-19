@@ -11,8 +11,7 @@ import '../providers/auth_notifier.dart';
 import '../models/auth_models.dart';
 import '../widgets/otp_input.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
+const _xniceAccent = AppColors.accent;
 
 class RegisterScreen extends ConsumerStatefulWidget {
   const RegisterScreen({super.key});
@@ -200,7 +199,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
             Container(
               padding: const EdgeInsets.all(18),
               decoration: BoxDecoration(
-                color: _xniceCyanSoft,
+                color: AppColors.brandSoft,
                 borderRadius: BorderRadius.circular(24),
               ),
               child: Column(
@@ -221,7 +220,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                     child: LinearProgressIndicator(
                       minHeight: 6,
                       value: _step / 3,
-                      color: _xniceCyan,
+                      color: AppColors.brand,
                       backgroundColor: Colors.white,
                     ),
                   ),
@@ -262,13 +261,13 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                     const SizedBox(height: 24),
                     FilledButton(
                       style: FilledButton.styleFrom(
-                        backgroundColor: _xniceCyan,
+                        backgroundColor: _xniceAccent,
                         foregroundColor: Colors.white,
                       ),
                       onPressed: _isLoading ? null : _step1Continue,
                       child:
                           _isLoading
-                              ? const CircularProgressIndicator()
+                              ? const CircularProgressIndicator(color: Colors.white, strokeWidth: 2)
                               : const Text('Tiếp tục'),
                     ),
                   ],
@@ -310,7 +309,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                     const SizedBox(height: 24),
                     FilledButton(
                       style: FilledButton.styleFrom(
-                        backgroundColor: _xniceCyan,
+                        backgroundColor: _xniceAccent,
                         foregroundColor: Colors.white,
                       ),
                       onPressed:
@@ -318,7 +317,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                       child: const Text('Hoàn tất'),
                     ),
                     TextButton(
-                      style: TextButton.styleFrom(foregroundColor: _xniceCyan),
+                      style: TextButton.styleFrom(foregroundColor: AppColors.brand),
                       onPressed:
                           _isLoading ? null : () => _step3Finish(skip: true),
                       child: const Text('Bỏ qua, thiết lập sau'),

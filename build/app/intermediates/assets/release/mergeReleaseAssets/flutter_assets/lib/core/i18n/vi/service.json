@@ -1,0 +1,28 @@
+{
+  "service": {
+    "listTotalServicesLabel": "Tổng số dịch vụ",
+    "groupPageBreadcrumbAria": "Điều hướng danh mục dịch vụ",
+    "listFilterServicesAria": "Lọc dịch vụ",
+    "listLoadMore": "Tải thêm danh sách",
+    "listLoadingMore": "Đang tải...",
+    "listEmpty": "Chưa có dịch vụ phù hợp.",
+    "listErrorFallback": "Không tải được danh sách. Vui lòng thử lại.",
+    "listRetry": "Thử lại",
+    "filterDialogTitle": "Lọc dịch vụ",
+    "filterDialogDescription": "Chọn khu vực, khoảng giá và cách sắp xếp danh sách.",
+    "filterDialogClose": "Đóng bộ lọc",
+    "filterRegionTitle": "Khu vực",
+    "filterPriceRangeTitle": "Khoảng giá",
+    "filterMinPriceLabel": "Từ",
+    "filterMaxPriceLabel": "Đến",
+    "filterMinPricePlaceholder": "0",
+    "filterMaxPricePlaceholder": "Không giới hạn",
+    "filterSortTitle": "Sắp xếp theo",
+    "filterSortViews": "Lượt xem",
+    "filterSortBookings": "Lượt book",
+    "filterSortLikes": "Yêu thích",
+    "filterPriceUnlimited": "Không giới hạn",
+    "filterApply": "Áp dụng",
+    "filterReset": "Đặt lại"
+  }
+}

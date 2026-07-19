@@ -1,0 +1,377 @@
+-- Merging decision tree log ---
+application
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:2:5-33:19
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:2:5-33:19
+MERGED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\2ad8e1caaa4652b531d3d7e51d430284\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\2ad8e1caaa4652b531d3d7e51d430284\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:3:9-39
+	android:icon
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:5:9-43
+	android:name
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:4:9-42
+manifest
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:1:1-46:12
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:1:1-46:12
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:1:1-46:12
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:1:1-46:12
+MERGED from [:shared_preferences_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\shared_preferences_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:webview_flutter_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\webview_flutter_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:flutter_secure_storage] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\flutter_secure_storage\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-10:12
+MERGED from [:path_provider_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\path_provider_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\fd0dd8d163b4ddc2976539cc5733d390\transformed\preference-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\8d7734ab80da2e2996dd2e6732459aa7\transformed\appcompat-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\837bac4ba94a1cb5356e6fa87b21555a\transformed\jetified-fragment-ktx-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.7.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b36828d75374d85305653a2f5fffa054\transformed\fragment-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.webkit:webkit:1.14.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\43705457a87be3a9974add48749ab089\transformed\webkit-1.14.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\66455266f4b9291cc0714f908ed04c3a\transformed\recyclerview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0e56d1e79282e2f9c513ea2d77b7b405\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b491a962db19b48041cc3a093ea85147\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.window:window-java:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7995e9c26980a13865601f8fa4b75111\transformed\jetified-window-java-1.2.0\AndroidManifest.xml:17:1-21:12
+MERGED from [androidx.activity:activity-ktx:1.8.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ab41857e5e32c886c9a866b60411e32e\transformed\jetified-activity-ktx-1.8.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7a73576df7905b999efcc70d6e5e3013\transformed\jetified-activity-1.8.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c0fd2c6d47861252126a1e64b306f7de\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0e02fc040d1b44032481921b88779b11\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\41fb8aa28861657745792133528e77f5\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\9cc8cccdc1f31aef62a01ec1a7b2eda4\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7774c838deb51d7f95996c6649171b4d\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\79d09fb62c5fa285f6242796439ab063\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b4ae296f6ecf88b986b11d26ec0652c8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4a49dcef6d7dc55bd62351677ff5009e\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b8b454a886312aa45dc57ba9e145701d\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\e669c1150367db4e7bc4fec38e3bc841\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c46561fc38a9f4d3f0b39184cbdbd8d6\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ccabd724eb56ec47d67b5f21512f7713\transformed\jetified-appcompat-resources-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0794b26b8f8ca0035896cf68f13b145b\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\e48c5ed2265b628c0ae4a9f01faee5cb\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c694b9ca52eb346fb89a5678cadb14ed\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1516d4232c12ba3fd7f1bbf1da244631\transformed\transition-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4c43083cdcd4e636b7466a9697a92b64\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b29d6699178e16343099bb2252842b53\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1e01c4180a9b88358652d955f8a80255\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\055435fae5c98627fa219f99a09e219f\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\3c5370b0bc778fef9311c38aaa2320b1\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1018933b41140dc765742b9916686f86\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\f53547e9e1273791ff26d478d8943cac\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4ef1e9bc6f14b61ff3aca236c7895c86\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\2ad8e1caaa4652b531d3d7e51d430284\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\f9a252d2e3ac913ab38d5c1aa7a9f1e9\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\45741375e16821dd2b9964124c9b7fa2\transformed\jetified-datastore-preferences-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\94a5c7ec4def97acd0582ff666b4eef1\transformed\jetified-datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c0851d36cd5f127c19ded7109fec6297\transformed\jetified-datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\af6848fbef4b253fa2556ac4712a4a80\transformed\jetified-datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4422fc0151c88d20065d906fe8720011\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\3a6629a3bfb2529c779dd1a257b46e5a\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b37587b2f0ba3e093128dac87a35cef9\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\63e9695dc55deb7d5362786e8f9a6c52\transformed\jetified-core-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\dc255b50da99f7867983d217154b52d6\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\a121114c32267084c0f9b1d7b8902761\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1364f87d92f299b782b55ab1e96347d4\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\99730e100631b3a83afdb02d7ab7dacc\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\64053525ee2c28d0cdc7c7a198641589\transformed\jetified-relinker-1.4.5\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:39:5-67
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:39:22-64
+queries
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:40:5-45:15
+intent#action:name:android.intent.action.PROCESS_TEXT+data:mimeType:text/plain
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:41:9-44:18
+action#android.intent.action.PROCESS_TEXT
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:42:13-72
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:42:21-70
+data
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:43:13-50
+	android:mimeType
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:43:19-48
+activity#net.onnice.onice_user_app.MainActivity
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:6:9-27:20
+	android:launchMode
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:9:13-43
+	android:hardwareAccelerated
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:13:13-47
+	android:windowSoftInputMode
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:14:13-55
+	android:exported
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:8:13-36
+	android:configChanges
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:12:13-163
+	android:theme
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:11:13-47
+	android:taskAffinity
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:10:13-36
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:7:13-41
+meta-data#io.flutter.embedding.android.NormalTheme
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:19:13-22:17
+	android:resource
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:21:15-52
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:20:15-70
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:24:17-68
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:25:17-76
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:25:27-74
+meta-data#flutterEmbedding
+ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:30:9-32:33
+	android:value
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:32:13-30
+	android:name
+		ADDED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml:31:13-44
+uses-sdk
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+MERGED from [:shared_preferences_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\shared_preferences_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\shared_preferences_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:webview_flutter_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\webview_flutter_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:webview_flutter_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\webview_flutter_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:flutter_secure_storage] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\flutter_secure_storage\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:6:5-8:53
+MERGED from [:flutter_secure_storage] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\flutter_secure_storage\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:6:5-8:53
+MERGED from [:path_provider_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\path_provider_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\path_provider_android\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\fd0dd8d163b4ddc2976539cc5733d390\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\fd0dd8d163b4ddc2976539cc5733d390\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\8d7734ab80da2e2996dd2e6732459aa7\transformed\appcompat-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\8d7734ab80da2e2996dd2e6732459aa7\transformed\appcompat-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\837bac4ba94a1cb5356e6fa87b21555a\transformed\jetified-fragment-ktx-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\837bac4ba94a1cb5356e6fa87b21555a\transformed\jetified-fragment-ktx-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b36828d75374d85305653a2f5fffa054\transformed\fragment-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b36828d75374d85305653a2f5fffa054\transformed\fragment-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.14.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\43705457a87be3a9974add48749ab089\transformed\webkit-1.14.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.14.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\43705457a87be3a9974add48749ab089\transformed\webkit-1.14.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\66455266f4b9291cc0714f908ed04c3a\transformed\recyclerview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\66455266f4b9291cc0714f908ed04c3a\transformed\recyclerview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0e56d1e79282e2f9c513ea2d77b7b405\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0e56d1e79282e2f9c513ea2d77b7b405\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b491a962db19b48041cc3a093ea85147\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b491a962db19b48041cc3a093ea85147\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-java:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7995e9c26980a13865601f8fa4b75111\transformed\jetified-window-java-1.2.0\AndroidManifest.xml:19:5-44
+MERGED from [androidx.window:window-java:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7995e9c26980a13865601f8fa4b75111\transformed\jetified-window-java-1.2.0\AndroidManifest.xml:19:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ab41857e5e32c886c9a866b60411e32e\transformed\jetified-activity-ktx-1.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ab41857e5e32c886c9a866b60411e32e\transformed\jetified-activity-ktx-1.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7a73576df7905b999efcc70d6e5e3013\transformed\jetified-activity-1.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7a73576df7905b999efcc70d6e5e3013\transformed\jetified-activity-1.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c0fd2c6d47861252126a1e64b306f7de\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c0fd2c6d47861252126a1e64b306f7de\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0e02fc040d1b44032481921b88779b11\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0e02fc040d1b44032481921b88779b11\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\41fb8aa28861657745792133528e77f5\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\41fb8aa28861657745792133528e77f5\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\9cc8cccdc1f31aef62a01ec1a7b2eda4\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\9cc8cccdc1f31aef62a01ec1a7b2eda4\transformed\jetified-lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7774c838deb51d7f95996c6649171b4d\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\7774c838deb51d7f95996c6649171b4d\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\79d09fb62c5fa285f6242796439ab063\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\79d09fb62c5fa285f6242796439ab063\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b4ae296f6ecf88b986b11d26ec0652c8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b4ae296f6ecf88b986b11d26ec0652c8\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4a49dcef6d7dc55bd62351677ff5009e\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4a49dcef6d7dc55bd62351677ff5009e\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b8b454a886312aa45dc57ba9e145701d\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b8b454a886312aa45dc57ba9e145701d\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\e669c1150367db4e7bc4fec38e3bc841\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\e669c1150367db4e7bc4fec38e3bc841\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c46561fc38a9f4d3f0b39184cbdbd8d6\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c46561fc38a9f4d3f0b39184cbdbd8d6\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ccabd724eb56ec47d67b5f21512f7713\transformed\jetified-appcompat-resources-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ccabd724eb56ec47d67b5f21512f7713\transformed\jetified-appcompat-resources-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0794b26b8f8ca0035896cf68f13b145b\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\0794b26b8f8ca0035896cf68f13b145b\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\e48c5ed2265b628c0ae4a9f01faee5cb\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\e48c5ed2265b628c0ae4a9f01faee5cb\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c694b9ca52eb346fb89a5678cadb14ed\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c694b9ca52eb346fb89a5678cadb14ed\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1516d4232c12ba3fd7f1bbf1da244631\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1516d4232c12ba3fd7f1bbf1da244631\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4c43083cdcd4e636b7466a9697a92b64\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4c43083cdcd4e636b7466a9697a92b64\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b29d6699178e16343099bb2252842b53\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b29d6699178e16343099bb2252842b53\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1e01c4180a9b88358652d955f8a80255\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1e01c4180a9b88358652d955f8a80255\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\055435fae5c98627fa219f99a09e219f\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\055435fae5c98627fa219f99a09e219f\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\3c5370b0bc778fef9311c38aaa2320b1\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\3c5370b0bc778fef9311c38aaa2320b1\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1018933b41140dc765742b9916686f86\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1018933b41140dc765742b9916686f86\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\f53547e9e1273791ff26d478d8943cac\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\f53547e9e1273791ff26d478d8943cac\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4ef1e9bc6f14b61ff3aca236c7895c86\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4ef1e9bc6f14b61ff3aca236c7895c86\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\2ad8e1caaa4652b531d3d7e51d430284\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\2ad8e1caaa4652b531d3d7e51d430284\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\f9a252d2e3ac913ab38d5c1aa7a9f1e9\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\f9a252d2e3ac913ab38d5c1aa7a9f1e9\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\45741375e16821dd2b9964124c9b7fa2\transformed\jetified-datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\45741375e16821dd2b9964124c9b7fa2\transformed\jetified-datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\94a5c7ec4def97acd0582ff666b4eef1\transformed\jetified-datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\94a5c7ec4def97acd0582ff666b4eef1\transformed\jetified-datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c0851d36cd5f127c19ded7109fec6297\transformed\jetified-datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c0851d36cd5f127c19ded7109fec6297\transformed\jetified-datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\af6848fbef4b253fa2556ac4712a4a80\transformed\jetified-datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\af6848fbef4b253fa2556ac4712a4a80\transformed\jetified-datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4422fc0151c88d20065d906fe8720011\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\4422fc0151c88d20065d906fe8720011\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\3a6629a3bfb2529c779dd1a257b46e5a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\3a6629a3bfb2529c779dd1a257b46e5a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b37587b2f0ba3e093128dac87a35cef9\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b37587b2f0ba3e093128dac87a35cef9\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\63e9695dc55deb7d5362786e8f9a6c52\transformed\jetified-core-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\63e9695dc55deb7d5362786e8f9a6c52\transformed\jetified-core-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\dc255b50da99f7867983d217154b52d6\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\dc255b50da99f7867983d217154b52d6\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\a121114c32267084c0f9b1d7b8902761\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\a121114c32267084c0f9b1d7b8902761\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1364f87d92f299b782b55ab1e96347d4\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\1364f87d92f299b782b55ab1e96347d4\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\99730e100631b3a83afdb02d7ab7dacc\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\99730e100631b3a83afdb02d7ab7dacc\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\64053525ee2c28d0cdc7c7a198641589\transformed\jetified-relinker-1.4.5\AndroidManifest.xml:5:5-43
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\64053525ee2c28d0cdc7c7a198641589\transformed\jetified-relinker-1.4.5\AndroidManifest.xml:5:5-43
+	tools:overrideLibrary
+		ADDED from [:flutter_secure_storage] C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\build\flutter_secure_storage\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:8:9-50
+	android:targetSdkVersion
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Thinkpad\projects\OnNice\xNiceUserApp\android\app\src\main\AndroidManifest.xml
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\c4810f125dfa23f5748671045d30b929\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#net.onnice.onice_user_app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#net.onnice.onice_user_app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\b535d3f9dc09ec117b51124879c4485e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\ad0844f6e92b1ad8005c33fc36f1eea3\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\6be4e37e2ddfeede67040cca60967d65\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thinkpad\.gradle\caches\8.10.2\transforms\33f13e622d4d1aef2f20af767a52911b\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

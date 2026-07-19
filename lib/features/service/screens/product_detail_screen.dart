@@ -28,9 +28,7 @@ const _tealGradient = LinearGradient(
   colors: [Color(0xFF84CFA6), Color(0xFF247F70), Color(0xFF1A6356)],
   stops: [0.0, 0.55, 1.0],
 );
-const _bookGreen = Color(0xFF16A34A);
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
+const _bookAccent = Color(0xFFC64450);
 
 class ProductDetailScreen extends ConsumerStatefulWidget {
   const ProductDetailScreen({super.key, required this.slug});
@@ -63,8 +61,11 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
 
   @override
   void dispose() {
-    if (ref.read(currentBookingActionProvider) == _startBooking) {
-      ref.read(currentBookingActionProvider.notifier).state = null;
+    // Check mounted before using ref
+    if (mounted) {
+      if (ref.read(currentBookingActionProvider) == _startBooking) {
+        ref.read(currentBookingActionProvider.notifier).state = null;
+      }
     }
     super.dispose();
   }
@@ -299,22 +300,29 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
           service.isOnlineBookable
               ? SafeArea(
                 child: Container(
-                  padding: const EdgeInsets.all(16),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                   decoration: BoxDecoration(
                     color: Colors.white,
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withValues(alpha: 0.08),
+                        color: Colors.black.withValues(alpha: 0.12),
                         blurRadius: 24,
-                        offset: const Offset(0, -8),
+                        offset: const Offset(0, -4),
                       ),
                     ],
                   ),
                   child: FilledButton(
                     style: FilledButton.styleFrom(
-                      backgroundColor: _bookGreen,
+                      backgroundColor: _bookAccent,
                       foregroundColor: Colors.white,
-                      padding: const EdgeInsets.symmetric(vertical: 15),
+                      padding: const EdgeInsets.symmetric(vertical: 16),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      textStyle: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                      ),
                     ),
                     onPressed: _startBooking,
                     child: const Text('Đặt lịch hẹn'),
@@ -340,7 +348,7 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
               child:
                   heroUrl != null
                       ? Image.network(heroUrl, fit: BoxFit.cover)
-                      : Container(color: _xniceCyanSoft),
+                      : Container(color: AppColors.brandSoft),
             ),
           ),
           const SizedBox(width: 12),
@@ -352,7 +360,7 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
                   Text(
                     service.groupName!,
                     style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                      color: _xniceCyan,
+                      color: AppColors.brand,
                       fontWeight: FontWeight.w600,
                     ),
                   ),
@@ -360,7 +368,8 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
                   service.name,
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
                     color: AppColors.navy,
-                    fontWeight: FontWeight.w700,
+                    fontWeight: FontWeight.w800,
+                    fontSize: 22,
                     height: 1.2,
                   ),
                 ),
@@ -373,16 +382,16 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
                     ),
                     decoration: BoxDecoration(
                       border: Border.all(
-                        color: _xniceCyan.withValues(alpha: 0.35),
+                        color: AppColors.brand.withValues(alpha: 0.35),
                       ),
                       borderRadius: BorderRadius.circular(8),
-                      color: _xniceCyanSoft,
+                      color: AppColors.brandSoft,
                     ),
                     child: Text(
                       service.displayCode,
                       style: const TextStyle(
                         fontWeight: FontWeight.w600,
-                        color: _xniceCyan,
+                        color: AppColors.brand,
                         fontSize: 13,
                       ),
                     ),
@@ -420,14 +429,14 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: AppColors.navy.withValues(alpha: 0.06)),
+        border: Border.all(color: AppColors.navy.withValues(alpha: 0.08)),
       ),
       child: InkWell(
         onTap: () => context.push('/shop/${branch.shopRouteSlug}'),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Icon(Icons.store_outlined, size: 18, color: _xniceCyan),
+            const Icon(Icons.store_outlined, size: 18, color: AppColors.brand),
             const SizedBox(width: 8),
             Expanded(
               child: Column(
@@ -493,7 +502,7 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
         decoration: BoxDecoration(
           border: Border(
             bottom: BorderSide(
-              color: selected ? _xniceCyan : Colors.transparent,
+              color: selected ? AppColors.brand : Colors.transparent,
               width: 3,
             ),
           ),
@@ -502,11 +511,11 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
           label,
           style: TextStyle(
             fontSize: 16,
-            fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+            fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
             color:
                 selected
                     ? AppColors.navy
-                    : AppColors.navy.withValues(alpha: 0.55),
+                    : const Color(0x992B333E), // 60% ink
           ),
         ),
       ),
@@ -517,9 +526,9 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(icon, size: 16, color: _xniceCyan),
+        Icon(icon, size: 16, color: AppColors.brand),
         const SizedBox(width: 4),
-        Text('$value', style: const TextStyle(fontSize: 13)),
+        Text('$value', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w500)),
       ],
     );
   }
@@ -580,11 +589,11 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   CircleAvatar(
-                    backgroundColor: _xniceCyanSoft,
+                    backgroundColor: AppColors.brandSoft,
                     child: Text(
                       '${step.sortOrder}',
                       style: const TextStyle(
-                        color: _xniceCyan,
+                        color: AppColors.brand,
                         fontWeight: FontWeight.bold,
                       ),
                     ),

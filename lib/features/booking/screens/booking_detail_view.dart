@@ -4,9 +4,6 @@ import 'package:intl/intl.dart';
 import '../../../core/theme/app_colors.dart';
 import '../models/onice_book_models.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
-
 class BookingDetailView extends StatelessWidget {
   const BookingDetailView({
     super.key,
@@ -28,9 +25,9 @@ class BookingDetailView extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(18),
           decoration: BoxDecoration(
-            color: _xniceCyanSoft,
+            color: AppColors.brandSoft,
             borderRadius: BorderRadius.circular(22),
-            border: Border.all(color: _xniceCyan.withValues(alpha: 0.2)),
+            border: Border.all(color: AppColors.brand.withValues(alpha: 0.2)),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -87,7 +84,7 @@ class BookingDetailView extends StatelessWidget {
           OutlinedButton(
             style: OutlinedButton.styleFrom(
               foregroundColor: AppColors.navy,
-              side: const BorderSide(color: _xniceCyan),
+              side: const BorderSide(color: AppColors.line),
             ),
             onPressed: onCancel,
             child: const Text('Hủy lịch'),
@@ -97,7 +94,7 @@ class BookingDetailView extends StatelessWidget {
           const SizedBox(height: 8),
           FilledButton(
             style: FilledButton.styleFrom(
-              backgroundColor: _xniceCyan,
+              backgroundColor: AppColors.accent,
               foregroundColor: Colors.white,
             ),
             onPressed: onRebook,

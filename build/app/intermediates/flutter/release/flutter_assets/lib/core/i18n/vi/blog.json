@@ -1,0 +1,416 @@
+{
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "slogan": "Xu hướng làm đẹp — mẹo hay, cảm hứng và bí quyết tỏa sáng mỗi ngày"
+    },
+    "search": {
+      "placeholder": "Tìm bài viết…",
+      "aria": "Tìm bài viết"
+    },
+    "categories": {
+      "hair": "Làm tóc",
+      "trends": "Xu hướng",
+      "care": "Chăm sóc",
+      "nail": "Nail",
+      "service": "Dịch vụ",
+      "tips": "Kinh nghiệm"
+    },
+    "trending": {
+      "title": "Đang được quan tâm",
+      "sectionAria": "Bài viết đang được quan tâm",
+      "prevAria": "Xem bài trước",
+      "nextAria": "Xem bài tiếp theo"
+    },
+    "featured": {
+      "justNow": "Vừa xong",
+      "shareAria": "Chia sẻ bài viết: {title}",
+      "sidebarCarouselAria": "Danh mục nổi bật — vuốt ngang",
+      "sidebar": {
+        "trends": "Xu hướng làm đẹp",
+        "care": "Chăm sóc & dưỡng da",
+        "nail": "Nail & thiết kế",
+        "hair": "Tóc & tạo kiểu",
+        "tips": "Mẹo hay từ chuyên gia"
+      }
+    },
+    "video": {
+      "title": "Video",
+      "sectionAria": "Video làm đẹp",
+      "playlist": {
+        "item1": "Hướng dẫn chăm sóc tóc tại nhà — bí quyết salon",
+        "item2": "Xu hướng nail art mùa này bạn nên thử",
+        "item3": "Quy trình dưỡng da spa chuẩn 5 bước",
+        "item4": "Tạo kiểu tóc nhanh cho buổi hẹn cuối tuần",
+        "item5": "Mẹo giữ màu nhuộm bền và bóng mượt",
+        "item6": "Trải nghiệm combo làm đẹp tiết kiệm thời gian"
+      }
+    },
+    "topics": {
+      "sectionAria": "Bài viết theo chủ đề",
+      "viewAll": "Xem thêm",
+      "trends": {
+        "title": "Xu hướng làm đẹp",
+        "categoryLabel": "Xu hướng làm đẹp",
+        "description": "Cập nhật xu hướng tóc, nail, makeup và phong cách được salon và chuyên gia đề xuất cho mùa này.",
+        "articles": {
+          "a1": {
+            "title": "Balayage mùa xuân — sắc màu nhẹ giúp tóc sáng và tự nhiên",
+            "description": "Gợi ý tone balayage phù hợp tông da Việt và cách giữ màu bền sau khi nhuộm tại salon."
+          },
+          "a2": {
+            "title": "Glass skin 2026 — làn da căng bóng không cần filter",
+            "description": "Tổng hợp bước dưỡng và liệu trình spa giúp da mịn, ẩm và phản chiếu ánh sáng tự nhiên."
+          },
+          "a3": {
+            "title": "Nail gradient đang hot — phối màu tinh tế cho mọi dịp",
+            "description": "Những combo màu gradient dễ ứng dụng, phù hợp đi làm và đi chơi cuối tuần."
+          },
+          "a4": {
+            "title": "Kiểu tóc layer theo khuôn mặt — chọn đúng để tôn nét",
+            "description": "Bảng gợi ý layer cho mặt tròn, dài và vuông cùng lưu ý khi cắt tại salon."
+          }
+        }
+      },
+      "care": {
+        "title": "Chăm sóc & spa",
+        "categoryLabel": "Chăm sóc & spa",
+        "description": "Mẹo chăm sóc da, tóc và thư giãn tại spa — từ routine tại nhà đến combo dịch vụ tại tiệm uy tín.",
+        "articles": {
+          "a1": {
+            "title": "Routine dưỡng da sáng khỏe — 5 bước buổi tối dễ duy trì",
+            "description": "Thứ tự làm sạch, toner, serum và khóa ẩm giúp da hấp thu tốt hơn sau liệu trình spa."
+          },
+          "a2": {
+            "title": "Gợi ý combo spa thư giãn cuối tuần tại salon gần bạn",
+            "description": "Kết hợp massage, chăm sóc da và gội dưỡng trong một buổi để nạp lại năng lượng."
+          },
+          "a3": {
+            "title": "Chăm sóc da dầu mùa nóng — giảm bóng nhờn cả ngày",
+            "description": "Sản phẩm và thói quen giúp cân bằng da dầu mà không làm khô hay kích ứng."
+          },
+          "a4": {
+            "title": "Mặt nạ cấp ẩm tại nhà — bổ trợ sau liệu trình chuyên sâu",
+            "description": "Cách chọn mặt nạ và tần suất sử dụng phù hợp từng loại da."
+          }
+        }
+      },
+      "nail": {
+        "title": "Nail & tạo kiểu",
+        "categoryLabel": "Nail & tạo kiểu",
+        "description": "Cẩm nang nail art, gel và chăm sóc tay — gợi ý mẫu đẹp, bền màu và phù hợp lối sống hằng ngày.",
+        "articles": {
+          "a1": {
+            "title": "Nail art tối giản cho văn phòng — thanh lịch mà không cầu kỳ",
+            "description": "Những thiết kế một màu, viền mảnh và nhấn kim tuyến nhẹ phù hợp môi trường công sở."
+          },
+          "a2": {
+            "title": "Gel nail bền màu — bí quyết chọn salon và chăm sóc sau làm",
+            "description": "Tiêu chí đánh giá kỹ thuật gel và cách bảo vệ móng giữa các lần hẹn."
+          },
+          "a3": {
+            "title": "Combo nail + chăm sóc tay — tiết kiệm thời gian một buổi",
+            "description": "Lợi ích khi đặt combo cắt da, dưỡng và sơn gel trong cùng lịch hẹn."
+          },
+          "a4": {
+            "title": "Mẫu nail cuối tuần — sắc màu nổi bật cho dịp đặc biệt",
+            "description": "Gợi ý tone đỏ, hồng và ánh chrome cho tiệc tối và chụp ảnh."
+          }
+        }
+      },
+      "pinned": {
+        "title": "Nổi bật",
+        "sectionAria": "Bài viết nổi bật được ghim",
+        "carouselAria": "Carousel bài viết nổi bật",
+        "item1": {
+          "title": "Bí quyết chọn kiểu tóc phù hợp khuôn mặt"
+        },
+        "item2": {
+          "title": "Xu hướng nhuộm tóc nổi bật mùa hè"
+        },
+        "item3": {
+          "title": "Gợi ý mẫu nail tối giản nhưng sang trọng"
+        }
+      }
+    },
+    "categoryPage": {
+      "breadcrumbAria": "Điều hướng danh mục blog",
+      "sectionAria": "Danh sách bài viết theo danh mục",
+      "hair": {
+        "description": "Cẩm nang làm tóc — từ cắt, nhuộm, tạo kiểu đến chăm sóc tại nhà. Gợi ý xu hướng và mẹo giữ tóc khỏe sau mỗi lần hẹn tại salon.",
+        "articles": {
+          "a1": {
+            "title": "Kiểu tóc layer trend 2026 — nhẹ nhàng, tôn khuôn mặt",
+            "description": "Gợi ý độ dài và phần mái layer phù hợp từng dáng mặt cùng lưu ý khi cắt tại salon."
+          },
+          "a2": {
+            "title": "Nhuộm balayage tự nhiên — sắc màu mềm cho tóc đen và nâu",
+            "description": "Cách chọn tone balayage hài hòa tông da và bí quyết giữ màu bền sau liệu trình."
+          },
+          "a3": {
+            "title": "Gội dưỡng tóc tại salon — khi nào nên đặt lịch định kỳ",
+            "description": "Lợi ích của gói gội dưỡng chuyên sâu và tần suất phù hợp từng loại tóc."
+          },
+          "a4": {
+            "title": "Tạo kiểu tóc nhanh 15 phút — sẵn sàng ra ngoài",
+            "description": "Vài bước đơn giản với máy sấy và lược để tóc bồng bềnh mà không tốn nhiều thời gian."
+          },
+          "a5": {
+            "title": "Chăm sóc tóc nhuộm tại nhà — giữ màu và độ bóng",
+            "description": "Sản phẩm dưỡng và thói quen giúp tóc nhuộm ít xơ rối, màu lâu phai."
+          },
+          "a6": {
+            "title": "Kiểu tóc phù hợp mặt tròn — gợi ý từ stylist",
+            "description": "Layer dài, mái lệch và độ phồng giúp cân đối tỷ lệ khuôn mặt tròn."
+          },
+          "a7": {
+            "title": "Uốn tóc sóng nước tự nhiên — mềm mại không giả",
+            "description": "Kỹ thuật uốn lọn to và sấy diffusor giúp sóng giữ form cả ngày."
+          },
+          "a8": {
+            "title": "Tóc mái curtain — xu hướng dễ ứng dụng mọi độ tuổi",
+            "description": "Cách cắt và tạo kiểu mái curtain che khuyết điểm trán và tôn mắt."
+          },
+          "a9": {
+            "title": "Phục hồi tóc hư tổn sau nhuộm — liệu trình tại salon",
+            "description": "Gói hấp keratin và dưỡng chuyên sâu giúp tóc bớt xơ rối sau hóa chất."
+          },
+          "a10": {
+            "title": "Màu nhuộm ash tone cho da ngăm — chọn đúng sắc độ",
+            "description": "Tone ash mát giúp tóc trông sang hơn mà không làm da xám xỉn."
+          },
+          "a11": {
+            "title": "Gội đầu đúng cách — giảm rụng và kích thích da đầu",
+            "description": "Nhiệt độ nước, cách massage và thời gian ủ dầu xả ảnh hưởng đến sức khỏe tóc."
+          },
+          "a12": {
+            "title": "Chọn dầu gội theo loại da đầu — dầu, khô hay nhạy cảm",
+            "description": "Bảng gợi ý sản phẩm và tần suất gội phù hợp từng tình trạng da đầu."
+          }
+        }
+      },
+      "trends": {
+        "articles": {
+          "a5": {
+            "title": "Clean girl makeup 2026 — da căng, màu môi tự nhiên",
+            "description": "Lớp nền mỏng, má hồng kem và highlight nhẹ tạo vẻ fresh cả ngày."
+          },
+          "a6": {
+            "title": "Brow lamination — lông mày gọn form suốt vài tuần",
+            "description": "Quy trình lamination tại salon và cách chăm sóc sau liệu trình."
+          },
+          "a7": {
+            "title": "French manicure neo-classic — trắng mỏng, viền tinh tế",
+            "description": "Biến tấu french tip cho cả đi làm và dự tiệc cuối tuần."
+          },
+          "a8": {
+            "title": "Soft glam cho tiệc cưới — lấp lánh vừa đủ",
+            "description": "Phối mắt khói nhẹ, má hồng ấm và son nude rose cho look cô dâu phù dâu."
+          },
+          "a9": {
+            "title": "TikTok hair hacks đáng thử — và điều cần tránh",
+            "description": "Lọc mẹo viral an toàn trước khi tự làm tại nhà hoặc mang đến salon."
+          },
+          "a10": {
+            "title": "Màu son berry mùa thu — berry, plum và wine",
+            "description": "Gợi ý tone son berry hợp da vàng và da hồng cho outfit mùa lạnh."
+          },
+          "a11": {
+            "title": "Dưỡng body glow skin — da body căng bóng như mặt",
+            "description": "Tẩy tế bào chết, dưỡng ẩm và oil body giúp da body mịn có ánh."
+          },
+          "a12": {
+            "title": "Piercing và phụ kiện tóc hot — điểm nhấn nhỏ, ấn tượng lớn",
+            "description": "Kẹp kim cương, dây buộc satin và ear cuff phối với tóc buộc thấp."
+          }
+        }
+      },
+      "care": {
+        "articles": {
+          "a5": {
+            "title": "Tẩy tế bào chết body đúng cách — da mịn không bong tróc",
+            "description": "Tần suất scrub và chọn hạt mịn phù hợp da khô, nhạy cảm."
+          },
+          "a6": {
+            "title": "Chống nắng hằng ngày — bước không thể bỏ qua",
+            "description": "SPF phổ rộng, tái apply và kết hợp với makeup không vệt trắng."
+          },
+          "a7": {
+            "title": "Liệu trình peel da tại spa — khi nào nên làm",
+            "description": "Phân biệt peel nhẹ và peel sâu, thời gian hồi phục và chăm sóc sau."
+          },
+          "a8": {
+            "title": "Massage mặt giảm căng thẳng — 10 phút tại salon",
+            "description": "Kỹ thuật massage lymph giúp thư giãn và da tươi hơn sau buổi làm."
+          },
+          "a9": {
+            "title": "Chăm sóc da nhạy cảm mùa lạnh — giảm đỏ và khô",
+            "description": "Sữa rửa mặt dịu, kem dưỡng đặc và hạn chế nước quá nóng khi rửa."
+          },
+          "a10": {
+            "title": "Serum vitamin C — cách dùng để không kích ứng",
+            "description": "Thời điểm apply, bảo quản và phối với SPF buổi sáng."
+          },
+          "a11": {
+            "title": "Tắm trắng an toàn tại spa — tiêu chí chọn cơ sở",
+            "description": "Kiểm tra thành phần, quy trình vệ sinh và kỳ vọng thực tế về kết quả."
+          },
+          "a12": {
+            "title": "Thói quen ngủ sớm cho da đẹp — phục hồi ban đêm",
+            "description": "Giấc ngủ đủ giúp da tự sửa chữa; kết hợp night cream và tắt màn hình sớm."
+          }
+        }
+      },
+      "nail": {
+        "articles": {
+          "a5": {
+            "title": "Nail french ombre — chuyển màu mềm, sang trọng",
+            "description": "Kỹ thuật gradient trắng-hồng hoặc nude-cam phù hợp môi trường công sở."
+          },
+          "a6": {
+            "title": "Dưỡng móng sau khi bỏ gel — phục hồi trong 2–3 tuần",
+            "description": "Dầu cuticle, kem dưỡng và nghỉ sơn để móng cứng lại."
+          },
+          "a7": {
+            "title": "Thiết kế nail họa tiết hoa — nhẹ nhàng cho xuân hè",
+            "description": "Hoa nhí pastel trên nền trong suốt, dễ phối váy và áo sáng màu."
+          },
+          "a8": {
+            "title": "Nail chrome và mirror — bắt sáng dưới đèn",
+            "description": "Bề mặt chrome cần kỹ thuật base chuẩn và top coat bảo vệ."
+          },
+          "a9": {
+            "title": "Combo pedicure + nail art — chân tay đồng bộ",
+            "description": "Đặt một lịch cho cả chân và tay giúp tiết kiệm thời gian chờ."
+          },
+          "a10": {
+            "title": "Màu nail theo mùa — xuân hồng, hè cam, thu nâu",
+            "description": "Bảng màu gợi ý theo từng mùa và outfit phổ biến."
+          },
+          "a11": {
+            "title": "Nail press-on tại nhà — nhanh cho dịp gấp",
+            "description": "Cách dán bền, chỉnh size và phối với đồ trang sức tay."
+          },
+          "a12": {
+            "title": "Bảo quản nail art lâu bền — tránh bong sơn sớm",
+            "description": "Đeo găng khi dọn nhà, dưỡng cuticle và hạn chế tiếp xúc hóa chất."
+          }
+        }
+      },
+      "service": {
+        "description": "Khám phá dịch vụ làm đẹp tại salon — combo tiết kiệm, đặt lịch online và trải nghiệm dịch vụ chất lượng gần bạn.",
+        "articles": {
+          "a1": {
+            "title": "Combo spa thư giãn cuối tuần — nạp năng lượng một buổi",
+            "description": "Gợi ý liệu trình massage, chăm sóc da và gội dưỡng trong cùng lịch hẹn."
+          },
+          "a2": {
+            "title": "Đặt lịch làm đẹp online — tiện lợi và chủ động thời gian",
+            "description": "Cách chọn dịch vụ, khung giờ và xác nhận lịch hẹn qua ứng dụng Onnice."
+          },
+          "a3": {
+            "title": "Gợi ý salon uy tín gần bạn — tiêu chí đánh giá nhanh",
+            "description": "Xem đánh giá, hình ảnh thực tế và bảng giá trước khi đặt lịch lần đầu."
+          },
+          "a4": {
+            "title": "Combo tóc + nail — tiết kiệm thời gian một buổi chiều",
+            "description": "Lợi ích khi gội tạo kiểu và làm nail trong cùng một lần ghé salon."
+          },
+          "a5": {
+            "title": "Trải nghiệm dịch vụ premium — khi nào nên thử",
+            "description": "Sự khác biệt giữa gói tiêu chuẩn và premium về thời gian, sản phẩm và kết quả."
+          },
+          "a6": {
+            "title": "Membership salon — có đáng đăng ký không",
+            "description": "So sánh quyền lợi thành viên, giảm giá và cam kết sử dụng dài hạn."
+          },
+          "a7": {
+            "title": "Dịch vụ tại nhà vs tại salon — chọn theo nhu cầu",
+            "description": "Ưu nhược điểm từng hình thức về chi phí, chất lượng và tiện lợi."
+          },
+          "a8": {
+            "title": "Lịch hẹn nhóm — đi làm đẹp cùng bạn bè",
+            "description": "Cách đặt nhiều slot liên tiếp và chọn combo phù hợp nhóm."
+          },
+          "a9": {
+            "title": "Quy trình chăm sóc khách VIP tại salon",
+            "description": "Không gian riêng, stylist chỉ định và ưu đãi đi kèm gói VIP."
+          },
+          "a10": {
+            "title": "So sánh giá dịch vụ các khu vực — biết để chọn đúng",
+            "description": "Mức giá tham khảo theo quận và loại hình salon từ bình dân đến cao cấp."
+          },
+          "a11": {
+            "title": "Gói làm đẹp theo mùa — ưu đãi Tết, hè, cuối năm",
+            "description": "Theo dõi campaign theo mùa để tận dụng combo giá tốt."
+          },
+          "a12": {
+            "title": "Hủy và đổi lịch — quyền lợi khách hàng cần biết",
+            "description": "Chính sách hoàn cọc, đổi giờ và thông báo trước bao lâu là hợp lý."
+          }
+        }
+      },
+      "tips": {
+        "description": "Kinh nghiệm thực tế khi đặt lịch, chọn salon và tận dụng dịch vụ làm đẹp — mẹo hay từ cộng đồng và chuyên gia.",
+        "articles": {
+          "a1": {
+            "title": "Mẹo chọn salon lần đầu — tránh bỡ ngỡ khi đến tiệm",
+            "description": "Nên xem ảnh thực tế, đọc review và chuẩn bị câu hỏi trước khi đặt lịch."
+          },
+          "a2": {
+            "title": "Chuẩn bị trước lịch hẹn — checklist 5 phút",
+            "description": "Đến đúng giờ, mang ảnh tham khảo và thông báo dị ứng giúp buổi hẹn suôn sẻ."
+          },
+          "a3": {
+            "title": "Đánh giá chất lượng dịch vụ — góp ý hữu ích cho salon",
+            "description": "Cách phản hồi cụ thể về kỹ thuật, thái độ và không gian sau mỗi lần trải nghiệm."
+          },
+          "a4": {
+            "title": "Tiết kiệm chi phí làm đẹp — combo và khung giờ vàng",
+            "description": "Theo dõi ưu đãi, đặt lịch giờ thấp điểm và chọn gói combo phù hợp nhu cầu."
+          },
+          "a5": {
+            "title": "Chia sẻ kinh nghiệm salon — giúp cộng đồng chọn đúng",
+            "description": "Review chi tiết về dịch vụ, giá và kết quả giúp người khác quyết định dễ hơn."
+          },
+          "a6": {
+            "title": "Nên tip bao nhiêu tại salon — gợi ý theo dịch vụ",
+            "description": "Mức tip tham khảo cho cắt tóc, nail và spa tại Việt Nam."
+          },
+          "a7": {
+            "title": "Mang theo gì khi đi làm nail — checklist nhỏ",
+            "description": "Ảnh tham khảo, khẩu trang, sạc dự phòng và ví điện tử."
+          },
+          "a8": {
+            "title": "Hỏi stylist điều gì trước khi cắt tóc",
+            "description": "Câu hỏi về độ dài, độ bảo trì và sản phẩm phù hợp tóc bạn."
+          },
+          "a9": {
+            "title": "Xử lý khi không hài lòng dịch vụ — góp ý hiệu quả",
+            "description": "Phản hồi ngay tại salon và kênh hỗ trợ để được xử lý nhanh."
+          },
+          "a10": {
+            "title": "Làm đẹp định kỳ — tần suất gợi ý từng dịch vụ",
+            "description": "Cắt tóc, gel nail, facial nên làm bao lâu một lần."
+          },
+          "a11": {
+            "title": "Chụp ảnh before/after đúng cách — lưu kết quả rõ ràng",
+            "description": "Ánh sáng tự nhiên, cùng góc chụp giúp so sánh và review chính xác."
+          },
+          "a12": {
+            "title": "Tích điểm và ưu đãi thành viên — tận dụng tối đa",
+            "description": "Theo dõi điểm, đổi voucher và kết hợp khuyến mãi theo mùa."
+          }
+        }
+      }
+    },
+    "categoriesSheet": {
+      "titleSr": "Danh mục bài viết",
+      "logoAlt": "Onnice",
+      "menuAria": "Mở danh mục bài viết",
+      "moreAria": "Xem thêm danh mục",
+      "close": "Đóng",
+      "empty": "Chưa có danh mục bài viết."
+    }
+  }
+}

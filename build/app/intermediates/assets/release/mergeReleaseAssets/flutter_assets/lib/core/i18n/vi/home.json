@@ -1,0 +1,176 @@
+{
+  "hero": {
+    "title": "Tim dich vu phu hop, chon shop uy tin, dat lich nhanh.",
+    "description": "Trai nghiem dat lich salon/spa/nail theo luong don gian, uu tien mobile-first va mo rong tung phase.",
+    "slogan": "Đặt hẹn dễ dàng - Làm đẹp mỗi ngày"
+  },
+  "heroPicker": {
+    "servicePlaceholder": "Dịch vụ nào?",
+    "serviceAny": "Tất cả dịch vụ",
+    "locationPlaceholder": "Ở đâu?",
+    "datePlaceholder": "Khi nào?",
+    "searchCta": "Tìm kiếm"
+  },
+  "heroTyping": {
+    "begin": "Khởi đầu",
+    "connect": "Kết nối",
+    "beauty": "Làm đẹp",
+    "confidence": "Tự tin",
+    "convenience": "Tiện lợi",
+    "speed": "Nhanh chóng",
+    "quality": "Chất lượng",
+    "premium": "Đẳng cấp",
+    "bannerAria": "Chọn ảnh nền {index}"
+  },
+  "flow": {
+    "title": "Luong chinh",
+    "step1": "1. Tim dich vu theo nhu cau",
+    "step2": "2. Chon shop va nhan su phu hop",
+    "step3": "3. Chon khung gio trong",
+    "step4": "4. Xac nhan va quan ly lich hen"
+  },
+  "mobileServicesSheet": {
+    "titleSr": "Dịch vụ",
+    "close": "Đóng",
+    "blog": "Blog",
+    "logoAlt": "Logo OnNice",
+    "categoriesLoading": "Đang tải danh mục…",
+    "categoriesEmpty": "Chưa có danh mục dịch vụ.",
+    "industryToggleAria": "{name} ({count} nhóm dịch vụ)"
+  },
+  "sections": {
+    "featuredBrands": "Thương hiệu nổi bật",
+    "recentlyViewed": "Lịch sử tương tác",
+    "tabViewed": "Đã xem",
+    "tabLiked": "Đã like",
+    "interactTabsAria": "Lọc theo đã xem hoặc đã like",
+    "customerReviews": "Đánh giá",
+    "customerReviewsNextAria": "Xem thêm đánh giá"
+  },
+  "businessPromo": {
+    "sectionAria": "OnNice cho doanh nghiệp",
+    "title": "OnNice cho doanh nghiệp",
+    "description": "Tăng cường hoạt động kinh doanh của bạn với nền tảng đặt lịch hàng đầu dành cho thẩm mỹ viện và spa. Quản lý lịch hẹn, nhân sự và dịch vụ trên một nền tảng duy nhất.",
+    "cta": "Đăng ký ngay",
+    "mobileCarouselAria": "Giao diện ứng dụng OnNice trên điện thoại",
+    "mobileSlideAlt": "Ảnh minh họa ứng dụng OnNice {index}",
+    "mobileSlideDotsAria": "Chọn ảnh minh họa",
+    "mobileSlideDotAria": "Ảnh {index}",
+    "registerDialog": {
+      "title": "Đăng ký OnNice",
+      "description": "Tạo tài khoản nhà cung cấp để bắt đầu quản lý lịch hẹn và dịch vụ.",
+      "close": "Đóng",
+      "cancel": "Huỷ",
+      "submit": "Đăng ký",
+      "partnerNameLabel": "Tên đối tác",
+      "partnerNamePlaceholder": "VD: ABC Nail Group",
+      "provinceTitle": "Tỉnh / Thành phố",
+      "emailLabel": "Email",
+      "emailLabelNote": "Bấm lấy OTP để xác thực email đăng ký",
+      "emailPlaceholder": "owner@salon.vn",
+      "getOtp": "Lấy OTP",
+      "getOtpRetry": "Gửi lại",
+      "otpRequesting": "Đang gửi…",
+      "accountChecking": "Đang kiểm tra…",
+      "otpCooldown": "{seconds}s",
+      "otpLabel": "Mã OTP xác thực",
+      "otpPlaceholder": "Nhập mã OTP",
+      "otpHint": "Mã OTP đã được gửi tới email của bạn.",
+      "otpHintDisabled": "Nhập email hợp lệ và bấm Lấy OTP để nhập mã xác thực.",
+      "otpVerified": "Email đã xác thực",
+      "phoneLabel": "Số điện thoại",
+      "phoneCodeLabel": "Mã quốc gia",
+      "phonePlaceholder": "901 234 567",
+      "phoneHint": "Có thể bỏ trống nếu chưa có số điện thoại.",
+      "partnerTypeTitle": "Loại đối tác",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholder": "Nhập mật khẩu",
+      "passwordHint": "Tối thiểu 8 ký tự, nên có chữ hoa, chữ thường và ký tự đặc biệt.",
+      "showPassword": "Hiện mật khẩu",
+      "hidePassword": "Ẩn mật khẩu",
+      "termsLabel": "Đồng ý với các điều khoản, chính sách tạo tài khoản của OnNice",
+      "successTitle": "Đăng ký thành công",
+      "successMessage": "Tài khoản nhà cung cấp của bạn đã được tạo thành công.",
+      "successLoginAccountLabel": "Tài khoản đăng nhập:",
+      "downloadAppHint": "Vui lòng tải app để sử dụng.",
+      "googlePlayAria": "Tải OnNice trên Google Play",
+      "appStoreAria": "Tải OnNice trên App Store",
+      "successClose": "Đóng",
+      "submitting": "Đang xử lý…",
+      "submitFailed": "Không thể hoàn tất đăng ký. Vui lòng thử lại sau.",
+      "errors": {
+        "displayName": {
+          "required": "Vui lòng nhập tên đối tác.",
+          "maxLength": "Tên đối tác tối đa 200 ký tự."
+        },
+        "email": {
+          "required": "Vui lòng nhập email.",
+          "invalid": "Email không hợp lệ.",
+          "accountExists": "Email này đã được đăng ký. Vui lòng dùng email khác hoặc đăng nhập.",
+          "usedByCustomer": "Email này đã thuộc tài khoản khách hàng. Mỗi email/SĐT chỉ đăng ký một loại tài khoản.",
+          "usedByStaff": "Email này thuộc tài khoản nhân viên. Vui lòng dùng email khác.",
+          "usedByAdmin": "Email này thuộc tài khoản quản trị. Vui lòng dùng email khác.",
+          "usedByOtherType": "Email này đã được sử dụng bởi loại tài khoản khác.",
+          "emailMismatch": "Email không khớp với email đã gửi OTP."
+        },
+        "emailOtp": {
+          "required": "Vui lòng nhập mã OTP.",
+          "invalid": "Mã OTP phải gồm 6 chữ số.",
+          "requestFailed": "Không gửi được mã OTP. Vui lòng thử lại sau.",
+          "checkFailed": "Không thể kiểm tra email/SĐT. Vui lòng thử lại.",
+          "invalidCode": "Mã OTP không đúng.",
+          "blocked": "OTP đã bị khóa. Vui lòng bấm Gửi lại để lấy mã mới.",
+          "expired": "Mã OTP đã hết hạn hoặc không còn hiệu lực. Vui lòng lấy mã mới."
+        },
+        "phoneLocalNumber": {
+          "invalid": "Số điện thoại không hợp lệ.",
+          "phoneExists": "Số điện thoại này đã được đăng ký NCC. Vui lòng dùng số khác.",
+          "usedByCustomer": "Số điện thoại này đã thuộc tài khoản khách hàng.",
+          "usedByStaff": "Số điện thoại này thuộc tài khoản nhân viên.",
+          "usedByAdmin": "Số điện thoại này thuộc tài khoản quản trị.",
+          "usedByOtherType": "Số điện thoại này đã được sử dụng bởi loại tài khoản khác."
+        },
+        "partnerType": {
+          "required": "Vui lòng chọn loại đối tác."
+        },
+        "password": {
+          "required": "Vui lòng nhập mật khẩu.",
+          "minLength": "Mật khẩu tối thiểu 8 ký tự."
+        }
+      }
+    }
+  },
+  "featuredLocations": {
+    "title": "Địa danh nổi bật",
+    "subtitle": "Khám phá theo địa danh nổi bật",
+    "hue": "Huế",
+    "saigon": "Sài Gòn",
+    "hanoi": "Hà Nội"
+  },
+  "cta": {
+    "explore": "Khám phá",
+    "bookAppointment": "Đặt lịch hẹn",
+    "viewAll": "Xem tất cả"
+  },
+  "siteLinks": {
+    "sectionAria": "Liên kết trang OnNice",
+    "brandHomeAria": "Về trang chủ OnNice",
+    "downloadApp": "Tải ứng dụng",
+    "downloadAppAria": "Tải ứng dụng OnNice",
+    "aboutTitle": "Giới thiệu về OnNice",
+    "businessTitle": "Dành cho doanh nghiệp",
+    "legalTitle": "Pháp lý",
+    "about": {
+      "careers": "Cơ hội nghề nghiệp",
+      "help": "Trợ giúp và hỗ trợ",
+      "blog": "Blog",
+      "sitemap": "Sơ đồ trang web"
+    },
+    "business": {
+      "partners": "Dành cho đối tác",
+      "pricing": "Bảng giá",
+      "support": "Hỗ trợ",
+      "status": "Trạng thái"
+    }
+  }
+}

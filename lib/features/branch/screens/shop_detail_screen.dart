@@ -27,8 +27,7 @@ const _tealGradient = LinearGradient(
   colors: [Color(0xFF84CFA6), Color(0xFF247F70), Color(0xFF1A6356)],
   stops: [0.0, 0.55, 1.0],
 );
-const _bookGreen = Color(0xFF16A34A);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
+const _bookAccent = AppColors.accent;
 
 class ShopDetailScreen extends ConsumerStatefulWidget {
   const ShopDetailScreen({super.key, required this.slug});
@@ -326,22 +325,29 @@ class _ShopDetailScreenState extends ConsumerState<ShopDetailScreen> {
       ),
       bottomNavigationBar: SafeArea(
         child: Container(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
           decoration: BoxDecoration(
             color: Colors.white,
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withValues(alpha: 0.08),
+                color: Colors.black.withValues(alpha: 0.12),
                 blurRadius: 24,
-                offset: const Offset(0, -8),
+                offset: const Offset(0, -4),
               ),
             ],
           ),
           child: FilledButton(
             style: FilledButton.styleFrom(
-              backgroundColor: _bookGreen,
+              backgroundColor: _bookAccent,
               foregroundColor: Colors.white,
-              padding: const EdgeInsets.symmetric(vertical: 15),
+              padding: const EdgeInsets.symmetric(vertical: 16),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+              textStyle: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.w700,
+              ),
             ),
             onPressed: _openBooking,
             child: Text(
@@ -362,7 +368,7 @@ class _ShopDetailScreenState extends ConsumerState<ShopDetailScreen> {
       return AspectRatio(
         aspectRatio: 4 / 3,
         child: Container(
-          color: _xniceCyanSoft,
+          color: AppColors.brandSoft,
           alignment: Alignment.center,
           child: Icon(
             Icons.storefront_outlined,
@@ -378,7 +384,7 @@ class _ShopDetailScreenState extends ConsumerState<ShopDetailScreen> {
         child: Image.network(
           bannerUrl!,
           fit: BoxFit.cover,
-          errorBuilder: (_, __, ___) => Container(color: _xniceCyanSoft),
+          errorBuilder: (_, __, ___) => Container(color: AppColors.brandSoft),
         ),
       );
     }
@@ -395,7 +401,7 @@ class _ShopDetailScreenState extends ConsumerState<ShopDetailScreen> {
               return Image.network(
                 galleryUrls[index],
                 fit: BoxFit.cover,
-                errorBuilder: (_, __, ___) => Container(color: _xniceCyanSoft),
+                errorBuilder: (_, __, ___) => Container(color: AppColors.brandSoft),
               );
             },
           ),
@@ -488,7 +494,7 @@ class _ShopDetailScreenState extends ConsumerState<ShopDetailScreen> {
                 trailing:
                     item.isOnlineBookable
                         ? IconButton(
-                          color: _bookGreen,
+                          color: AppColors.brand,
                           icon: const Icon(Icons.add_circle_outline),
                           onPressed: () => _bookSingleService(item),
                         )

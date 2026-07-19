@@ -5,6 +5,7 @@ import '../config/home_content_blocks_fallback.dart';
 import '../models/home_content_block_models.dart';
 import '../providers/home_providers.dart';
 import 'home_business_promo_section.dart';
+import 'home_customer_reviews_carousel_section.dart';
 import 'home_marketplace_sections.dart';
 import 'home_recently_viewed_section.dart';
 
@@ -87,6 +88,8 @@ Widget? buildHomeContentSection({
       return HomePostListSection(
         items: ref.watch(homeBlogPostsProvider).valueOrNull ?? const [],
       );
+    case 'customerReviews':
+      return const HomeCustomerReviewsCarouselSection();
     default:
       return null;
   }
@@ -95,6 +98,7 @@ Widget? buildHomeContentSection({
 List<Widget> buildHomeTailSections() {
   return const [
     HomeRecentlyViewedSection(),
+    HomeCustomerReviewsCarouselSection(),
     HomeBusinessPromoSection(),
   ];
 }

@@ -1,0 +1,176 @@
+{
+  "hero": {
+    "title": "Find the right service, choose a trusted shop, and book fast.",
+    "description": "Experience a simple salon/spa/nail booking flow with mobile-first priority and phased expansion.",
+    "slogan": "Book with ease — look your best every day"
+  },
+  "heroPicker": {
+    "servicePlaceholder": "Which service?",
+    "serviceAny": "All services",
+    "locationPlaceholder": "Where?",
+    "datePlaceholder": "When?",
+    "searchCta": "Search"
+  },
+  "heroTyping": {
+    "begin": "Fresh start",
+    "connect": "Connect",
+    "beauty": "Beauty",
+    "confidence": "Confidence",
+    "convenience": "Convenience",
+    "speed": "Quick & easy",
+    "quality": "Quality",
+    "premium": "Premium",
+    "bannerAria": "Select background image {index}"
+  },
+  "flow": {
+    "title": "Main flow",
+    "step1": "1. Find services by your needs",
+    "step2": "2. Choose a suitable shop and staff",
+    "step3": "3. Select an available timeslot",
+    "step4": "4. Confirm and manage your booking"
+  },
+  "mobileServicesSheet": {
+    "titleSr": "Services",
+    "close": "Close",
+    "blog": "Blog",
+    "logoAlt": "Onnice logo",
+    "categoriesLoading": "Loading categories…",
+    "categoriesEmpty": "No service categories yet.",
+    "industryToggleAria": "{name} ({count} service groups)"
+  },
+  "sections": {
+    "featuredBrands": "Featured brands",
+    "recentlyViewed": "Interaction history",
+    "tabViewed": "Viewed",
+    "tabLiked": "Liked",
+    "interactTabsAria": "Filter by viewed or liked",
+    "customerReviews": "Reviews",
+    "customerReviewsNextAria": "Show more reviews"
+  },
+  "businessPromo": {
+    "sectionAria": "OnNice for business",
+    "title": "OnNice for business",
+    "description": "Grow your salon or spa with a leading booking platform. Manage appointments, staff, and services in one place.",
+    "cta": "Sign up now",
+    "mobileCarouselAria": "OnNice app on mobile",
+    "mobileSlideAlt": "OnNice app screenshot {index}",
+    "mobileSlideDotsAria": "Choose screenshot",
+    "mobileSlideDotAria": "Screenshot {index}",
+    "registerDialog": {
+      "title": "Register on OnNice",
+      "description": "Create a provider account to manage appointments and services.",
+      "close": "Close",
+      "cancel": "Cancel",
+      "submit": "Register",
+      "partnerNameLabel": "Partner name",
+      "partnerNamePlaceholder": "e.g. ABC Nail Group",
+      "provinceTitle": "Province / City",
+      "emailLabel": "Email",
+      "emailLabelNote": "Click Get OTP to verify your registration email",
+      "emailPlaceholder": "owner@salon.com",
+      "getOtp": "Get OTP",
+      "getOtpRetry": "Resend",
+      "otpRequesting": "Sending…",
+      "accountChecking": "Checking…",
+      "otpCooldown": "{seconds}s",
+      "otpLabel": "Verification OTP",
+      "otpPlaceholder": "Enter OTP code",
+      "otpHint": "An OTP code has been sent to your email.",
+      "otpHintDisabled": "Enter a valid email and click Get OTP to enter the verification code.",
+      "otpVerified": "Email verified",
+      "phoneLabel": "Phone number",
+      "phoneCodeLabel": "Country code",
+      "phonePlaceholder": "901 234 567",
+      "phoneHint": "Optional if you do not have a phone number yet.",
+      "partnerTypeTitle": "Partner type",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter password",
+      "passwordHint": "At least 8 characters; include upper, lower case and a special character.",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "termsLabel": "I agree to OnNice account terms and policies",
+      "successTitle": "Registration successful",
+      "successMessage": "Your provider account has been created successfully.",
+      "successLoginAccountLabel": "Login account:",
+      "downloadAppHint": "Please download the app to get started.",
+      "googlePlayAria": "Get OnNice on Google Play",
+      "appStoreAria": "Get OnNice on the App Store",
+      "successClose": "Close",
+      "submitting": "Processing…",
+      "submitFailed": "Registration could not be completed. Please try again later.",
+      "errors": {
+        "displayName": {
+          "required": "Please enter a partner name.",
+          "maxLength": "Partner name must be at most 200 characters."
+        },
+        "email": {
+          "required": "Please enter an email.",
+          "invalid": "Invalid email address.",
+          "accountExists": "This email is already registered. Use another email or sign in.",
+          "usedByCustomer": "This email belongs to a customer account. Each email/phone can only register one account type.",
+          "usedByStaff": "This email belongs to a staff account. Please use a different email.",
+          "usedByAdmin": "This email belongs to an admin account. Please use a different email.",
+          "usedByOtherType": "This email is already used by another account type.",
+          "emailMismatch": "Email does not match the address used for OTP."
+        },
+        "emailOtp": {
+          "required": "Please enter the OTP code.",
+          "invalid": "OTP must be 6 digits.",
+          "requestFailed": "Could not send the OTP code. Please try again later.",
+          "checkFailed": "Could not verify email/phone. Please try again.",
+          "invalidCode": "Incorrect OTP code.",
+          "blocked": "OTP is locked. Click Resend to get a new code.",
+          "expired": "OTP has expired or is no longer valid. Please request a new code."
+        },
+        "phoneLocalNumber": {
+          "invalid": "Invalid phone number.",
+          "phoneExists": "This phone number is already registered as a provider. Use another number.",
+          "usedByCustomer": "This phone number belongs to a customer account.",
+          "usedByStaff": "This phone number belongs to a staff account.",
+          "usedByAdmin": "This phone number belongs to an admin account.",
+          "usedByOtherType": "This phone number is already used by another account type."
+        },
+        "partnerType": {
+          "required": "Please select a partner type."
+        },
+        "password": {
+          "required": "Please enter a password.",
+          "minLength": "Password must be at least 8 characters."
+        }
+      }
+    }
+  },
+  "featuredLocations": {
+    "title": "Featured places",
+    "subtitle": "Explore by featured places",
+    "hue": "Hue",
+    "saigon": "Ho Chi Minh City",
+    "hanoi": "Hanoi"
+  },
+  "cta": {
+    "explore": "Explore",
+    "bookAppointment": "Book",
+    "viewAll": "View all"
+  },
+  "siteLinks": {
+    "sectionAria": "OnNice site links",
+    "brandHomeAria": "Go to OnNice home",
+    "downloadApp": "Download app",
+    "downloadAppAria": "Download the OnNice app",
+    "aboutTitle": "About OnNice",
+    "businessTitle": "For business",
+    "legalTitle": "Legal",
+    "about": {
+      "careers": "Careers",
+      "help": "Help and support",
+      "blog": "Blog",
+      "sitemap": "Sitemap"
+    },
+    "business": {
+      "partners": "For partners",
+      "pricing": "Pricing",
+      "support": "Support",
+      "status": "Status"
+    }
+  }
+}

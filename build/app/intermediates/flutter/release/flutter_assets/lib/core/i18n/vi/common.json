@@ -1,0 +1,251 @@
+{
+  "app": {
+    "name": "Onice User"
+  },
+  "metadata": {
+    "title": "Onnice",
+    "titleTemplate": "%s | Onnice",
+    "description": "Nền tảng tìm dịch vụ làm đẹp, chọn salon uy tín và đặt lịch nhanh cho nail, spa và chăm sóc da.",
+    "keywordsCsv": "đặt lịch làm đẹp, salon, spa, nail, Onnice, book lịch online, tiệm nail",
+    "ogImageAlt": "Onnice — đặt lịch làm đẹp"
+  },
+  "profilePage": {
+    "title": "Hồ sơ",
+    "headerAria": "Trang hồ sơ của bạn",
+    "logout": "Đăng xuất",
+    "explore": "Khám phá",
+    "customerMenuAria": "Menu tài khoản khách hàng",
+    "tabsNavAria": "Điều hướng tab hồ sơ",
+    "tabs": {
+      "overview": "Hoạt động",
+      "bookingHistory": "Lịch sử đặt",
+      "account": "Tài khoản"
+    },
+    "overview": {
+      "pendingBookings": {
+        "title": "Booking đang chờ",
+        "fieldServiceCount": "Số dịch vụ",
+        "fieldStaff": "Nhân viên",
+        "fieldBookedAt": "Ngày đặt",
+        "fieldArrivalAt": "Ngày đến",
+        "staffUnassigned": "Chưa chọn",
+        "serviceCountValue": "{count} dịch vụ",
+        "viewDetailAria": "Xem chi tiết booking {code}",
+        "status": {
+          "pending_confirmation": "Chờ xác nhận",
+          "confirmed": "Đã xác nhận, chờ booking"
+        },
+        "empty": "Chưa có booking đang chờ.",
+        "exploreNow": "Khám phá ngay"
+      },
+      "recentInteractions": {
+        "title": "Tương tác gần đây",
+        "empty": "Chưa có hoạt động xem hoặc yêu thích.",
+        "paginationAria": "Phân trang tương tác gần đây",
+        "pageLabel": "Trang {page} / {pageCount}",
+        "prev": "Trang trước",
+        "next": "Trang sau"
+      }
+    },
+    "bookingDetail": {
+      "title": "Chi tiết lịch hẹn",
+      "closeAria": "Đóng chi tiết lịch hẹn"
+    },
+    "bookingHistory": {
+      "title": "Lịch sử đặt",
+      "totalLabel": "{count} lịch hẹn",
+      "empty": "Chưa có lịch hẹn nào.",
+      "exploreNow": "Khám phá ngay",
+      "fieldServiceCount": "Số dịch vụ",
+      "fieldStaff": "Nhân viên",
+      "fieldBookedAt": "Ngày đặt",
+      "fieldArrivalAt": "Ngày đến",
+      "staffUnassigned": "Chưa chọn",
+      "serviceCountValue": "{count} dịch vụ",
+      "viewDetailAria": "Xem chi tiết lịch hẹn {code}",
+      "paginationAria": "Phân trang lịch sử đặt",
+      "pageLabel": "Trang {page} / {pageCount}",
+      "prev": "Trang trước",
+      "next": "Trang sau",
+      "status": {
+        "pending_confirmation": "Chờ xác nhận",
+        "confirmed": "Đã xác nhận",
+        "checked_in": "Đã check-in",
+        "in_progress": "Đang phục vụ",
+        "checked_out": "Đã check-out",
+        "completed": "Hoàn thành",
+        "cancelled": "Đã hủy",
+        "no_show": "Khách không đến"
+      }
+    },
+    "account": {
+      "subTabsNavAria": "Điều hướng tab tài khoản",
+      "subTabs": {
+        "info": "Thông tin",
+        "password": "Mật khẩu"
+      },
+      "info": {
+        "code": "Mã khách hàng",
+        "codePlaceholder": "—",
+        "loginEmail": "Email đăng nhập",
+        "loginEmailPlaceholder": "—",
+        "firstName": "Tên",
+        "lastName": "Họ",
+        "phone": "Số điện thoại",
+        "phoneCode": "Mã vùng",
+        "phonePlaceholder": "Chưa cập nhật",
+        "address": "Địa chỉ",
+        "birthday": "Sinh nhật",
+        "birthdayDay": "Ngày",
+        "birthdayMonth": "Tháng",
+        "birthdayYear": "Năm",
+        "birthdayYearOptional": "Năm (tùy chọn)",
+        "gender": "Giới tính",
+        "genderOptions": {
+          "male": "Nam",
+          "female": "Nữ",
+          "other": "Khác",
+          "undisclosed": "Không tiết lộ"
+        },
+        "save": "Lưu",
+        "savedMessage": "Đã lưu thông tin tài khoản.",
+        "errorFirstNameRequired": "Vui lòng nhập tên.",
+        "errorLastNameRequired": "Vui lòng nhập họ.",
+        "errorSaveFailed": "Không thể lưu thông tin. Vui lòng thử lại."
+      },
+      "password": {
+        "currentPassword": "Mật khẩu cũ",
+        "newPassword": "Mật khẩu mới",
+        "confirmPassword": "Nhập lại mật khẩu",
+        "save": "Lưu",
+        "createPassword": "Tạo mật khẩu",
+        "savedMessage": "Đã lưu mật khẩu.",
+        "createdMessage": "Đã tạo mật khẩu.",
+        "showPassword": "Hiện mật khẩu",
+        "hidePassword": "Ẩn mật khẩu",
+        "errorCurrentRequired": "Vui lòng nhập mật khẩu cũ.",
+        "errorNewRequired": "Vui lòng nhập mật khẩu mới.",
+        "errorConfirmMismatch": "Mật khẩu mới và xác nhận không khớp.",
+        "errorSaveFailed": "Không thể lưu mật khẩu. Vui lòng thử lại."
+      }
+    }
+  },
+  "button": {
+    "startBooking": "Bat dau dat lich",
+    "lookupBooking": "Tra cuu lich hen"
+  },
+  "locale": {
+    "pickerAria": "Chọn ngôn ngữ",
+    "optionVi": "Tiếng Việt",
+    "optionEn": "English"
+  },
+  "header": {
+    "account": "Tài khoản",
+    "blog": "Blog",
+    "exploreLocations": "Khám phá địa điểm"
+  },
+  "searchLocation": {
+    "placeholder": "Ở đâu?",
+    "permissionTitle": "Quyền truy cập vị trí",
+    "permissionBody": "Bật quyền vị trí để nhanh chóng tìm dịch vụ gần bạn và khung giờ còn trống.",
+    "enableButton": "Bật truy cập vị trí",
+    "enableButtonLoading": "Đang lấy vị trí…",
+    "selectRegionButton": "Chọn khu vực",
+    "selectProvinceLabel": "Chọn tỉnh / thành phố",
+    "selectProvincePlaceholder": "— Chọn tỉnh thành —",
+    "provincesLoading": "Đang tải danh sách tỉnh thành…",
+    "provincesLoadError": "Không tải được danh sách tỉnh thành. Vui lòng thử lại.",
+    "clearProvinceAria": "Xóa khu vực đã chọn",
+    "locationActiveTitle": "Vị trí hiện tại",
+    "locationActiveBody": "Đang dùng vị trí thiết bị để gợi ý dịch vụ gần bạn.",
+    "deniedMessage": "Trình duyệt đã chặn quyền vị trí. Hãy bật lại trong cài đặt trình duyệt rồi thử lại.",
+    "unavailableMessage": "Không lấy được vị trí hiện tại. Vui lòng thử lại hoặc chọn khu vực thủ công.",
+    "unsupportedMessage": "Trình duyệt không hỗ trợ chia sẻ vị trí."
+  },
+  "searchService": {
+    "placeholderService": "Tìm dịch vụ",
+    "placeholderShop": "Tìm cửa hàng",
+    "placeholderBoth": "Tìm theo chuyên viên, dịch vụ, thương hiệu",
+    "recentSearchesTitle": "Tìm kiếm gần đây",
+    "searchTrendsTitle": "Xu hướng tìm kiếm",
+    "trendGroupBrand": "Thương hiệu",
+    "trendGroupService": "Dịch vụ",
+    "trendGroupStaff": "Nhân viên",
+    "trendSelectAria": "Tìm xu hướng: {keyword}",
+    "recentSearchSample": "Chăm sóc tóc",
+    "popularServicesTitle": "Dịch vụ phổ biến",
+    "dialogPanelAria": "Gợi ý tìm thương hiệu, dịch vụ và chuyên viên",
+    "tabBrand": "Thương hiệu",
+    "tabService": "Dịch vụ",
+    "tabStaff": "Chuyên viên",
+    "tabAll": "Tất cả",
+    "tabListAria": "Lọc gợi ý theo danh mục",
+    "sectionLocations": "Địa điểm",
+    "sectionServices": "Dịch vụ",
+    "sectionStaff": "Chuyên viên",
+    "sectionViewMore": "Xem thêm",
+    "suggestionsTitle": "Gợi ý",
+    "suggestionsEmpty": "Không có gợi ý phù hợp.",
+    "suggestionsLoading": "Đang tải gợi ý…",
+    "recentSelectAria": "Tìm lại: {query}",
+    "searchNow": "Tìm kiếm ngay",
+    "searchNowAria": "Tìm kiếm với từ khóa đã nhập",
+    "clearRecentSearches": "Xóa",
+    "clearRecentSearchesAria": "Xóa lịch sử tìm kiếm gần đây",
+    "clearQueryAria": "Xóa từ khóa tìm kiếm"
+  },
+  "footerLegal": {
+    "sectionAria": "Thông tin pháp lý",
+    "brandTagline": "Uy tín làm nên thương hiệu",
+    "businessLicense": "Giấy phép kinh doanh số: "
+  },
+  "mobileFooterTab": {
+    "home": "Trang chủ",
+    "services": "Dịch vụ",
+    "explore": "Khám phá",
+    "locations": "Địa điểm",
+    "blog": "Blog",
+    "account": "Tài khoản",
+    "book": "Đặt hẹn",
+    "appointments": "Lịch hẹn"
+  },
+  "search": {
+    "resultsHeading": "Kết quả tìm kiếm",
+    "queryFallback": "Tất cả",
+    "totalSectionsLabel": "Tìm thấy",
+    "sectionBranches": "Cửa hàng",
+    "sectionServices": "Dịch vụ",
+    "sectionStaff": "Chuyên viên",
+    "tabBranches": "Địa điểm",
+    "tabServices": "Dịch vụ",
+    "tabStaff": "Chuyên viên",
+    "tabAll": "Tất cả",
+    "tabListAria": "Lọc kết quả theo danh mục",
+    "tabEmpty": "Chưa có kết quả trong danh mục này.",
+    "staffAtBranch": "Tại {branch}",
+    "viewBranch": "Xem cửa hàng",
+    "viewService": "Xem dịch vụ",
+    "sectionViewMore": "Xem thêm",
+    "loading": "Đang tải kết quả…",
+    "loadError": "Không tải được kết quả tìm kiếm. Vui lòng thử lại.",
+    "emptyQuery": "Nhập từ khóa và bấm Tìm kiếm để xem kết quả.",
+    "provinceBrowseTitle": "Cửa hàng tại {province}",
+    "demoNotice": "Dữ liệu demo — chưa kết nối API."
+  },
+  "termsUsePage": {
+    "title": "Điều khoản sử dụng"
+  },
+  "privacyPolicyPage": {
+    "title": "Chính sách bảo mật"
+  },
+  "termsServicePage": {
+    "title": "Điều khoản dịch vụ"
+  },
+  "legalPages": {
+    "relatedTitle": "Liên quan",
+    "relatedNavAria": "Các trang pháp lý liên quan",
+    "privacyPolicy": "Chính sách quyền riêng tư",
+    "termsService": "Điều khoản dịch vụ",
+    "termsUse": "Điều khoản sử dụng"
+  }
+}

@@ -8,8 +8,12 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/safe_screen_body.dart';
 import '../providers/booking_session_provider.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
+const _tealGradient = LinearGradient(
+  begin: Alignment.topLeft,
+  end: Alignment.bottomRight,
+  colors: [Color(0xFF84CFA6), Color(0xFF247F70), Color(0xFF1A6356)],
+  stops: [0.0, 0.55, 1.0],
+);
 
 class BookingStepScaffold extends ConsumerWidget {
   const BookingStepScaffold({
@@ -84,57 +88,78 @@ class BookingStepScaffold extends ConsumerWidget {
         children: [
           Container(
             padding: const EdgeInsets.fromLTRB(12, 8, 16, 12),
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               color: Colors.white,
-              boxShadow: [
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.05),
-                  blurRadius: 18,
-                  offset: const Offset(0, 8),
-                ),
-              ],
+              border: Border(
+                bottom: BorderSide(color: Color(0x1A2B333E)), // border-[#2B333E]/10
+              ),
             ),
-            child: Row(
+            child: Column(
               children: [
-                IconButton.filledTonal(
-                  style: IconButton.styleFrom(
-                    backgroundColor: _xniceCyanSoft,
-                    foregroundColor: AppColors.navy,
-                  ),
-                  onPressed: () => context.pop(),
-                  icon: const Icon(Icons.arrow_back),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    title,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      color: AppColors.navy,
-                      fontWeight: FontWeight.w700,
+                Row(
+                  children: [
+                    IconButton.filledTonal(
+                      style: IconButton.styleFrom(
+                        backgroundColor: AppColors.brandSoft,
+                        foregroundColor: AppColors.navy,
+                      ),
+                      onPressed: () => context.pop(),
+                      icon: const Icon(Icons.arrow_back),
                     ),
-                  ),
-                ),
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 12,
-                    vertical: 7,
-                  ),
-                  decoration: BoxDecoration(
-                    color: _xniceCyanSoft,
-                    borderRadius: BorderRadius.circular(999),
-                    border: Border.all(
-                      color: _xniceCyan.withValues(alpha: 0.35),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 16,
+                          vertical: 10,
+                        ),
+                        decoration: BoxDecoration(
+                          gradient: _tealGradient,
+                          borderRadius: BorderRadius.circular(8),
+                          boxShadow: [
+                            BoxShadow(
+                              color: AppColors.brand.withValues(alpha: 0.35),
+                              blurRadius: 10,
+                              offset: const Offset(0, 2),
+                            ),
+                          ],
+                        ),
+                        child: Text(
+                          title,
+                          textAlign: TextAlign.center,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 16,
+                            letterSpacing: 0.5,
+                          ),
+                        ),
+                      ),
                     ),
-                  ),
-                  child: Text(
-                    '$step/$totalSteps',
-                    style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                      color: AppColors.navy,
-                      fontWeight: FontWeight.w700,
+                    const SizedBox(width: 8),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 7,
+                      ),
+                      decoration: BoxDecoration(
+                        color: AppColors.brandSoft,
+                        borderRadius: BorderRadius.circular(999),
+                        border: Border.all(
+                          color: AppColors.brand.withValues(alpha: 0.35),
+                        ),
+                      ),
+                      child: Text(
+                        '$step/$totalSteps',
+                        style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                          color: AppColors.navy,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
                     ),
-                  ),
+                  ],
                 ),
               ],
             ),
@@ -147,7 +172,7 @@ class BookingStepScaffold extends ConsumerWidget {
                 minHeight: 6,
                 value: step / totalSteps,
                 backgroundColor: AppColors.navy.withValues(alpha: 0.08),
-                color: _xniceCyan,
+                color: AppColors.brand,
               ),
             ),
           ),
@@ -156,6 +181,9 @@ class BookingStepScaffold extends ConsumerWidget {
             Container(
               decoration: BoxDecoration(
                 color: Colors.white,
+                border: const Border(
+                  top: BorderSide(color: AppColors.line),
+                ),
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black.withValues(alpha: 0.08),
@@ -199,12 +227,10 @@ class BookingStepScaffold extends ConsumerWidget {
                                         l10n,
                                         serviceCount,
                                       ),
-                                      style: TextStyle(
+                                      style: const TextStyle(
                                         fontSize: 11,
                                         fontWeight: FontWeight.w400,
-                                        color: AppColors.navy.withValues(
-                                          alpha: 0.62,
-                                        ),
+                                        color: Color(0xFF5C6773),
                                       ),
                                     ),
                                   const TextSpan(text: ': '),
@@ -215,6 +241,7 @@ class BookingStepScaffold extends ConsumerWidget {
                                             : '',
                                     style: const TextStyle(
                                       fontWeight: FontWeight.w800,
+                                      fontSize: 14,
                                     ),
                                   ),
                                 ],
@@ -248,6 +275,7 @@ class BookingStepScaffold extends ConsumerWidget {
                                             : '',
                                     style: const TextStyle(
                                       fontWeight: FontWeight.w800,
+                                      fontSize: 14,
                                     ),
                                   ),
                                 ],
@@ -274,6 +302,7 @@ class BookingStepScaffold extends ConsumerWidget {
                                     text: timeBookText ?? '',
                                     style: const TextStyle(
                                       fontWeight: FontWeight.w800,
+                                      fontSize: 14,
                                     ),
                                   ),
                                 ],
@@ -287,14 +316,14 @@ class BookingStepScaffold extends ConsumerWidget {
                         width: double.infinity,
                         child: FilledButton(
                           style: FilledButton.styleFrom(
-                            backgroundColor: _xniceCyan,
+                            backgroundColor: AppColors.accent,
                             foregroundColor: Colors.white,
-                            disabledBackgroundColor: AppColors.navy.withValues(
-                              alpha: 0.12,
+                            disabledBackgroundColor: AppColors.accent.withValues(
+                              alpha: 0.35,
                             ),
                             padding: const EdgeInsets.symmetric(vertical: 15),
                             shape: RoundedRectangleBorder(
-                              borderRadius: BorderRadius.circular(18),
+                              borderRadius: BorderRadius.circular(12),
                             ),
                           ),
                           onPressed:

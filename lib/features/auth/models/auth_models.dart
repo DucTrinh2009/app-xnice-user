@@ -20,6 +20,7 @@ class CustomerAuthUser {
     required this.id,
     required this.userName,
     required this.accountType,
+    this.email,
     this.profileId,
     this.roles = const [],
   });
@@ -29,6 +30,7 @@ class CustomerAuthUser {
         id: jsonStringRequired(json['id']),
         userName: jsonStringRequired(json['userName']),
         accountType: jsonString(json['accountType']) ?? 'customer',
+        email: jsonString(json['email']),
         profileId: jsonString(json['profileId']),
         roles: jsonList(json['roles']).map((e) => e.toString()).toList(),
       );
@@ -36,6 +38,7 @@ class CustomerAuthUser {
   final String id;
   final String userName;
   final String accountType;
+  final String? email;
   final String? profileId;
   final List<String> roles;
 
@@ -43,6 +46,7 @@ class CustomerAuthUser {
         'id': id,
         'userName': userName,
         'accountType': accountType,
+        if (email != null) 'email': email,
         'profileId': profileId,
         'roles': roles,
       };
@@ -117,6 +121,58 @@ class CustomerAuthLoginResult {
 }
 
 typedef CustomerRegisterResult = CustomerAuthLoginResult;
+
+class AnonymousTokenResult {
+  const AnonymousTokenResult({
+    required this.accessToken,
+    required this.expiresInMinutes,
+  });
+
+  factory AnonymousTokenResult.fromJson(Map<String, dynamic> json) =>
+      AnonymousTokenResult(
+        accessToken: jsonStringRequired(json['accessToken']),
+        expiresInMinutes: jsonInt(json['expiresInMinutes'], fallback: 60),
+      );
+
+  final String accessToken;
+  final int expiresInMinutes;
+
+  Map<String, dynamic> toJson() => {
+        'accessToken': accessToken,
+        'expiresInMinutes': expiresInMinutes,
+      };
+}
+
+class AccountCheckRequest {
+  const AccountCheckRequest({
+    required this.email,
+    this.accountType = 'customer',
+  });
+
+  final String email;
+  final String accountType;
+
+  Map<String, dynamic> toJson() => {
+        'email': email,
+        'accountType': accountType,
+      };
+}
+
+class AccountCheckResult {
+  const AccountCheckResult({
+    required this.exists,
+    this.loginEmail,
+  });
+
+  factory AccountCheckResult.fromJson(Map<String, dynamic> json) =>
+      AccountCheckResult(
+        exists: jsonBool(json['exists']),
+        loginEmail: jsonString(json['loginEmail']),
+      );
+
+  final bool exists;
+  final String? loginEmail;
+}
 
 class OtpSendRequest {
   const OtpSendRequest({

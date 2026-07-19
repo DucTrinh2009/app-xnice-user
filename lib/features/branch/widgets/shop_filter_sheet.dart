@@ -55,7 +55,7 @@ class _ShopFilterSheetState extends ConsumerState<ShopFilterSheet> {
                 error: (e, _) => Text('Lỗi tải tỉnh: $e'),
                 data:
                     (provinces) => DropdownButtonFormField<String?>(
-                      initialValue: _provinceId,
+                      value: _provinceId,
                       decoration: const InputDecoration(
                         labelText: 'Tỉnh/thành',
                       ),
@@ -76,7 +76,7 @@ class _ShopFilterSheetState extends ConsumerState<ShopFilterSheet> {
               ),
               const SizedBox(height: 12),
               DropdownButtonFormField<String?>(
-                initialValue: _partnerType,
+                value: _partnerType,
                 decoration: const InputDecoration(labelText: 'Loại hình'),
                 items: const [
                   DropdownMenuItem(value: null, child: Text('Tất cả')),
@@ -90,7 +90,7 @@ class _ShopFilterSheetState extends ConsumerState<ShopFilterSheet> {
               ),
               const SizedBox(height: 12),
               DropdownButtonFormField<String>(
-                initialValue: _sortBy,
+                value: _sortBy,
                 decoration: const InputDecoration(labelText: 'Sắp xếp'),
                 items: const [
                   DropdownMenuItem(

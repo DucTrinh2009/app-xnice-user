@@ -8,9 +8,6 @@ import '../../../core/theme/app_colors.dart';
 import 'package:onice_user_app/features/booking/lib/booking_qr_url.dart';
 import '../providers/booking_session_provider.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
-
 class BookingSuccessScreen extends ConsumerWidget {
   const BookingSuccessScreen({super.key});
 
@@ -36,13 +33,13 @@ class BookingSuccessScreen extends ConsumerWidget {
                 width: 108,
                 height: 108,
                 decoration: const BoxDecoration(
-                  color: _xniceCyanSoft,
+                  color: AppColors.brandSoft,
                   shape: BoxShape.circle,
                 ),
                 child: const Icon(
                   Icons.check_circle,
                   size: 72,
-                  color: _xniceCyan,
+                  color: AppColors.brand,
                 ),
               ),
               const SizedBox(height: 16),
@@ -120,8 +117,11 @@ class BookingSuccessScreen extends ConsumerWidget {
                 width: double.infinity,
                 child: FilledButton(
                   style: FilledButton.styleFrom(
-                    backgroundColor: _xniceCyan,
+                    backgroundColor: AppColors.accent,
                     foregroundColor: Colors.white,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
                   ),
                   onPressed: () => context.go('/booking/qr/$code'),
                   child: Text(_t(context, 'qrDetail.pageTitle')),
@@ -133,7 +133,10 @@ class BookingSuccessScreen extends ConsumerWidget {
                 child: OutlinedButton(
                   style: OutlinedButton.styleFrom(
                     foregroundColor: AppColors.navy,
-                    side: const BorderSide(color: _xniceCyan),
+                    side: const BorderSide(color: AppColors.line),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
                   ),
                   onPressed: () {
                     ref.read(bookingSessionProvider.notifier).clear();

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/media_url.dart';
 import '../../branch/models/branch_list_models.dart';
 
-const _cyan = Color(0xFF12C7D8);
 const _ink = Color(0xFF101828);
 const _muted = Color(0xFF667085);
 
@@ -121,7 +121,7 @@ class BranchCard extends StatelessWidget {
                         const Icon(
                           Icons.event_available_outlined,
                           size: 17,
-                          color: _cyan,
+                          color: AppColors.brand,
                         ),
                         const SizedBox(width: 4),
                         Text(
@@ -143,7 +143,7 @@ class BranchCard extends StatelessWidget {
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontSize: 12,
-                          color: _cyan.withValues(alpha: 0.95),
+                          color: AppColors.brand.withValues(alpha: 0.95),
                           fontWeight: FontWeight.w700,
                         ),
                       ),
@@ -160,9 +160,9 @@ class BranchCard extends StatelessWidget {
 
   Widget _placeholder() {
     return Container(
-      color: const Color(0xFFE9FBFD),
+      color: AppColors.brandSoft,
       child: const Center(
-        child: Icon(Icons.storefront_outlined, color: _cyan, size: 34),
+        child: Icon(Icons.storefront_outlined, color: AppColors.brand, size: 34),
       ),
     );
   }
@@ -177,7 +177,7 @@ class _Badge extends StatelessWidget {
   Widget build(BuildContext context) {
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: _cyan,
+        color: AppColors.brand,
         borderRadius: BorderRadius.circular(999),
       ),
       child: Padding(

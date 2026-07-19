@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../features/auth/providers/auth_notifier.dart';
 import '../theme/app_colors.dart';
 
-class AppShell extends StatelessWidget {
+class AppShell extends ConsumerWidget {
   const AppShell({super.key, required this.child});
 
   final Widget child;
@@ -16,8 +18,10 @@ class AppShell extends StatelessWidget {
     return 2;
   }
 
-  Future<void> _onTap(BuildContext context, int index) async {
+  Future<void> _onTap(BuildContext context, int index, WidgetRef ref) async {
     FocusManager.instance.primaryFocus?.unfocus();
+    final isLoggedIn = ref.read(authProvider).isLoggedIn;
+
     switch (index) {
       case 0:
         context.go('/service');
@@ -29,18 +33,27 @@ class AppShell extends StatelessWidget {
         context.go('/');
         return;
       case 3:
+        if (!isLoggedIn) {
+          context.push('/auth/check');
+          return;
+        }
         context.go('/appointments');
         return;
       case 4:
+        if (!isLoggedIn) {
+          context.push('/auth/check');
+          return;
+        }
         context.go('/profile');
         return;
     }
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final location = GoRouterState.of(context).uri.path;
     final currentIndex = indexForLocation(location);
+    final isLoggedIn = ref.watch(authProvider).isLoggedIn;
 
     final items = [
       _NavItem(
@@ -55,7 +68,11 @@ class AppShell extends StatelessWidget {
         Icons.calendar_today_outlined,
         Icons.calendar_today,
       ),
-      _NavItem('Tài khoản', Icons.person_outline, Icons.person),
+      _NavItem(
+        'Tài khoản',
+        isLoggedIn ? Icons.manage_accounts_outlined : Icons.person_outline,
+        isLoggedIn ? Icons.manage_accounts_rounded : Icons.person,
+      ),
     ];
 
     return Scaffold(
@@ -69,11 +86,11 @@ class AppShell extends StatelessWidget {
             color: AppColors.surface,
             borderRadius: BorderRadius.circular(28),
             border: Border.all(color: AppColors.line),
-            boxShadow: [
+            boxShadow: const [
               BoxShadow(
-                color: AppColors.ink.withValues(alpha: 0.08),
+                color: Color(0x47000000), // rgba(0,0,0,0.28)
                 blurRadius: 20,
-                offset: const Offset(0, 8),
+                offset: Offset(0, 8),
               ),
             ],
           ),
@@ -85,7 +102,7 @@ class AppShell extends StatelessWidget {
                   child: _NavButton(
                     item: items[i],
                     selected: currentIndex == i,
-                    onTap: () => _onTap(context, i),
+                    onTap: () => _onTap(context, i, ref),
                   ),
                 ),
             ],
@@ -117,8 +134,9 @@ class _NavButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final labelColor = selected ? AppColors.primary : AppColors.muted;
-    final iconColor = selected ? Colors.white : AppColors.muted;
+    final labelColor =
+        selected ? AppColors.primary : const Color(0xFF6F7698);
+    final iconColor = selected ? Colors.white : const Color(0xFF6F7698);
     final icon = selected ? item.activeIcon : item.icon;
 
     if (item.label == 'Khám phá') {
@@ -133,27 +151,27 @@ class _NavButton extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Container(
-                  width: 46,
-                  height: 46,
+                  width: 44, // Match h-11 w-11
+                  height: 44,
                   decoration: BoxDecoration(
                     color: AppColors.accent,
                     shape: BoxShape.circle,
                     boxShadow: [
                       BoxShadow(
-                        color: AppColors.accent.withValues(alpha: 0.35),
-                        blurRadius: 14,
+                        color: AppColors.accent.withValues(alpha: 0.45), // Match rgba(198,68,80,0.45)
+                        blurRadius: 20,
                         offset: const Offset(0, 8),
                       ),
                     ],
                   ),
-                  child: Icon(Icons.explore_rounded, size: 21, color: Colors.white),
+                  child: const Icon(Icons.explore_rounded, size: 22, color: Colors.white),
                 ),
                 const SizedBox(height: 4),
                 _NavLabel(
                   label: item.label,
-                  color: selected ? AppColors.primary : AppColors.accent,
+                  color: selected ? AppColors.primary : const Color(0xFFF6816F), // Brand Coral 200
                   fontWeight: FontWeight.w800,
-                  fontSize: 12,
+                  fontSize: 13,
                   useFittedBox: false,
                 ),
               ],
@@ -185,7 +203,7 @@ class _NavButton extends StatelessWidget {
               label: item.label,
               color: labelColor,
               fontWeight: selected ? FontWeight.w800 : FontWeight.w500,
-              fontSize: 11,
+              fontSize: 12,
               useFittedBox: true,
             ),
           ],

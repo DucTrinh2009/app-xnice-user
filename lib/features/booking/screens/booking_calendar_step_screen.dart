@@ -11,9 +11,6 @@ import '../providers/booking_session_provider.dart';
 import '../utils/booking_slot_utils.dart';
 import '../widgets/booking_step_scaffold.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
-
 class BookingCalendarStepScreen extends ConsumerStatefulWidget {
   const BookingCalendarStepScreen({super.key});
 
@@ -140,12 +137,12 @@ class _BookingCalendarStepScreenState
                             padding: const EdgeInsets.symmetric(vertical: 10),
                             decoration: BoxDecoration(
                               color:
-                                  selected ? _xniceCyanSoft : Colors.white,
+                                  selected ? AppColors.brandSoft : Colors.white,
                               borderRadius: BorderRadius.circular(16),
                               border: Border.all(
                                 color:
                                     selected
-                                        ? _xniceCyan
+                                        ? AppColors.brand
                                         : AppColors.navy.withValues(alpha: 0.08),
                                 width: selected ? 2 : 1,
                               ),
@@ -197,7 +194,7 @@ class _BookingCalendarStepScreenState
                       ],
                       borderRadius: BorderRadius.circular(16),
                       selectedColor: AppColors.navy,
-                      fillColor: _xniceCyanSoft,
+                      fillColor: AppColors.brandSoft,
                       color: AppColors.navy.withValues(alpha: 0.72),
                       onPressed: (index) {
                         final next = switch (index) {
@@ -260,11 +257,11 @@ class _BookingCalendarStepScreenState
         return ChoiceChip(
           label: Text(slot),
           selected: selected,
-          selectedColor: _xniceCyanSoft,
-          checkmarkColor: _xniceCyan,
+          selectedColor: AppColors.brandSoft,
+          checkmarkColor: AppColors.brand,
           side: BorderSide(
             color:
-                selected ? _xniceCyan : AppColors.navy.withValues(alpha: 0.08),
+                selected ? AppColors.brand : AppColors.navy.withValues(alpha: 0.08),
           ),
           labelStyle: TextStyle(
             color: selected ? AppColors.navy : null,

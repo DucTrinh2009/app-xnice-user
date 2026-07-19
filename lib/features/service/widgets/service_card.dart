@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
+import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/media_url.dart';
 import '../models/service_list_models.dart';
 
@@ -223,7 +224,7 @@ class ServiceCard extends StatelessWidget {
 
   Widget _placeholder() {
     return Container(
-      color: const Color(0xFFE9FBFD),
+      color: AppColors.brandSoft,
       child: const Center(
         child: Icon(Icons.spa_outlined, color: _primaryGreen, size: 28),
       ),

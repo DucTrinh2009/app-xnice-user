@@ -538,7 +538,7 @@ class _TabStrip extends StatelessWidget {
                 child: ChoiceChip(
                   label: Text('${tab.$2} (${countFor(tab.$1)})'),
                   selected: activeTab == tab.$1,
-                  selectedColor: const Color(0xFFE9FBFD),
+                  selectedColor: AppColors.brandSoft,
                   backgroundColor: Colors.white,
                   labelStyle: TextStyle(
                     color:

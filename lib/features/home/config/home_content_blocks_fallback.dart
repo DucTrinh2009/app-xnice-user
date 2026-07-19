@@ -72,6 +72,16 @@ const homeContentBlocksFallback = <HomeContentBlock>[
     maxItems: 4,
     contentSource: HomeContentSource(kind: 'static', ref: 'MOCK_SHOP_POSTS'),
   ),
+  HomeContentBlock(
+    id: 'reviews-latest',
+    sectionKey: 'customer_reviews',
+    order: 70,
+    sectionType: 'customerReviews',
+    isActive: true,
+    isView: true,
+    maxItems: 4,
+    contentSource: HomeContentSource(kind: 'static', ref: 'HOME_CUSTOMER_REVIEWS'),
+  ),
 ];
 
 List<HomeContentBlock> resolveHomeShellContentBlocks(
@@ -92,4 +102,5 @@ const homeClientShellSectionTypes = <String>{
   'staffCarousel',
   'brandCarousel',
   'postListGrid',
+  'customerReviews',
 };

@@ -1,5 +1,8 @@
 import 'package:go_router/go_router.dart';
 
+import '../../features/auth/screens/account_check_screen.dart';
+import '../../features/auth/screens/login_credential_screen.dart';
+import '../../features/auth/screens/register_flow_screen.dart';
 import '../../features/auth/screens/register_screen.dart';
 import '../../features/booking/screens/booking_calendar_step_screen.dart';
 import '../../features/booking/screens/booking_info_step_screen.dart';
@@ -13,7 +16,8 @@ import '../../features/branch/screens/shop_list_screen.dart';
 import '../../features/home/screens/home_screen.dart';
 import '../../features/post/screens/post_detail_screen.dart';
 import '../../features/provider/screens/provider_register_screen.dart';
-import '../../features/profile/screens/profile_screen.dart';
+import '../../features/profile/screens/xnice_appointments_screen.dart';
+import '../../features/profile/screens/xnice_my_screen.dart';
 import '../../features/search/screens/search_screen.dart';
 import '../../features/service/screens/product_detail_screen.dart';
 import '../../features/service/screens/service_list_screen.dart';
@@ -97,7 +101,7 @@ class AppRouter {
             path: '/profile',
             pageBuilder:
                 (context, state) => const NoTransitionPage(
-                  child: LogScreen(name: 'Profile', child: ProfileScreen()),
+                  child: LogScreen(name: 'Profile', child: XNiceMyScreen()),
                 ),
           ),
           GoRoute(
@@ -106,7 +110,7 @@ class AppRouter {
                 (context, state) => const NoTransitionPage(
                   child: LogScreen(
                     name: 'ProfileAppointments',
-                    child: ProfileScreen(initialTab: 1),
+                    child: XNiceAppointmentsScreen(),
                   ),
                 ),
           ),
@@ -166,6 +170,34 @@ class AppRouter {
                     ),
               ),
             ],
+          ),
+        ],
+      ),
+      GoRoute(
+        path: '/auth',
+        redirect: (context, state) =>
+            state.uri.path == '/auth' ? '/auth/check' : null,
+        routes: [
+          GoRoute(
+            path: 'check',
+            builder: (context, state) => const LogScreen(
+              name: 'AuthCheck',
+              child: AccountCheckScreen(),
+            ),
+          ),
+          GoRoute(
+            path: 'credential',
+            builder: (context, state) => const LogScreen(
+              name: 'AuthCredential',
+              child: LoginCredentialScreen(),
+            ),
+          ),
+          GoRoute(
+            path: 'register',
+            builder: (context, state) => const LogScreen(
+              name: 'AuthRegister',
+              child: RegisterFlowScreen(),
+            ),
           ),
         ],
       ),

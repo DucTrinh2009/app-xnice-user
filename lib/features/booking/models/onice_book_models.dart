@@ -271,6 +271,9 @@ class CustomerBookingListItem {
     required this.status,
     required this.statusName,
     required this.branchDisplayName,
+    this.branchAddress,
+    this.totalServiceCount = 0,
+    this.staffName,
     required this.scheduledDate,
     required this.startTimeLocal,
     required this.source,
@@ -278,11 +281,16 @@ class CustomerBookingListItem {
 
   factory CustomerBookingListItem.fromJson(Map<String, dynamic> json) =>
       CustomerBookingListItem(
-        bookingId: jsonStringRequired(json['bookingId']),
+        bookingId: jsonStringRequired(json['bookingId'] ?? json['id']),
         code: jsonStringRequired(json['code']),
         status: jsonString(json['status']) ?? '',
         statusName: jsonString(json['statusName']) ?? '',
-        branchDisplayName: jsonStringRequired(json['branchDisplayName']),
+        branchDisplayName:
+            jsonString(json['branchDisplayName']) ??
+            jsonStringRequired(json['branchName']),
+        branchAddress: jsonString(json['branchAddress']),
+        totalServiceCount: jsonInt(json['totalServiceCount']),
+        staffName: jsonString(json['staffName']),
         scheduledDate: jsonStringRequired(json['scheduledDate']),
         startTimeLocal: jsonStringRequired(json['startTimeLocal']),
         source: jsonString(json['source']) ?? 'online',
@@ -293,6 +301,9 @@ class CustomerBookingListItem {
   final String status;
   final String statusName;
   final String branchDisplayName;
+  final String? branchAddress;
+  final int totalServiceCount;
+  final String? staffName;
   final String scheduledDate;
   final String startTimeLocal;
   final String source;

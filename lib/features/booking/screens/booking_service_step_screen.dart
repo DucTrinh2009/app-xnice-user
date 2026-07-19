@@ -14,9 +14,7 @@ import '../models/onice_book_models.dart';
 import '../providers/booking_session_provider.dart';
 import '../widgets/booking_step_scaffold.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
-const _parityGreen = Color(0xFF16A34A);
+const _parityGreen = AppColors.brand;
 
 class BookingServiceStepScreen extends ConsumerStatefulWidget {
   const BookingServiceStepScreen({super.key});
@@ -106,10 +104,10 @@ class _BookingServiceStepScreenState
               gradient: const LinearGradient(
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
-                colors: [Colors.white, _xniceCyanSoft],
+                colors: [Colors.white, AppColors.brandSoft],
               ),
               borderRadius: BorderRadius.circular(22),
-              border: Border.all(color: _xniceCyan.withValues(alpha: 0.12)),
+              border: Border.all(color: AppColors.brand.withValues(alpha: 0.12)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -137,7 +135,7 @@ class _BookingServiceStepScreenState
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: _xniceCyan.withValues(alpha: 0.15)),
+              border: Border.all(color: AppColors.brand.withValues(alpha: 0.15)),
             ),
             child: Row(
               children: [
@@ -151,7 +149,7 @@ class _BookingServiceStepScreenState
                   ),
                 ),
                 TextButton.icon(
-                  style: TextButton.styleFrom(foregroundColor: _xniceCyan),
+                  style: TextButton.styleFrom(foregroundColor: AppColors.brand),
                   onPressed:
                       _loadingSheet ? null : () => _openAddServiceSheet(branch),
                   icon:
@@ -181,7 +179,7 @@ class _BookingServiceStepScreenState
                 decoration: BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: _xniceCyan.withValues(alpha: 0.12)),
+                  border: Border.all(color: AppColors.brand.withValues(alpha: 0.12)),
                   boxShadow: [
                     BoxShadow(
                       color: Colors.black.withValues(alpha: 0.04),
@@ -266,7 +264,7 @@ class _BookingServiceStepScreenState
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
               gradient: const LinearGradient(
-                colors: [AppColors.navy, Color(0xFF0E3A4A)],
+                colors: [AppColors.navy, AppColors.brandDark],
               ),
               borderRadius: BorderRadius.circular(20),
             ),

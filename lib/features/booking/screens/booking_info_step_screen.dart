@@ -16,8 +16,6 @@ import '../providers/booking_session_provider.dart';
 import '../widgets/booking_step_scaffold.dart';
 
 const _lookupDebounceMs = 500;
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
 
 bool _isValidEmail(String email) {
   return RegExp(r'^[^@]+@[^@]+\.[^@]+').hasMatch(email.trim());
@@ -284,9 +282,9 @@ class _BookingInfoStepScreenState extends ConsumerState<BookingInfoStepScreen> {
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: _xniceCyanSoft,
+                color: AppColors.brandSoft,
                 borderRadius: BorderRadius.circular(20),
-                border: Border.all(color: _xniceCyan.withValues(alpha: 0.2)),
+                border: Border.all(color: AppColors.brand.withValues(alpha: 0.2)),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,

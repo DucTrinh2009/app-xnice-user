@@ -1,0 +1,182 @@
+{
+  "anonymousTokenFailed": "Could not start an anonymous session. Check your connection and try again.",
+  "bookingWebInsertBranchIdInvalid": "Branch information is invalid. Please pick a shop again.",
+  "bookingWebInsertTimeBookInvalid": "Please choose a valid date and time before completing.",
+  "bookingWebInsertServicesMissing": "Please select at least one service.",
+  "bookingWebInsertCustomerIncomplete": "Please enter your phone number and first or last name.",
+  "bookingWebInsertTooManyServices": "You can book at most 20 services per appointment. Please remove some.",
+  "bookingWebInsertPayloadInvalid": "Your booking data is incomplete or invalid.",
+  "bookingWebInsertTokenMissing": "No booking session. Please refresh the page and try again.",
+  "bookingWebInsertNetworkError": "Could not send the request. Check your connection and try again.",
+  "bookingWebInsertApiMessageMissing": "Booking failed. Please try again.",
+  "status": {
+    "pending": "Pending confirmation",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled"
+  },
+  "stepService": {
+    "sectionTitle": "Services for your appointment",
+    "addService": "Add service",
+    "removeServiceAria": "Remove service {name}",
+    "emptyBookedList": "No services in your appointment yet. Tap \"Add service\" to add from your selected branch, or browse shops if you have not chosen a branch yet."
+  },
+  "stepStaff": {
+    "sectionTitle": "Choose staff",
+    "sectionDescription": "You can select only one staff member per appointment.",
+    "selectStaffAria": "Select staff member {name}",
+    "selectAnyStaffAria": "Select any staff or choose later",
+    "anyStaffLabel": "Any staff",
+    "anyStaffSubtitle": "Choose a specific staff member later",
+    "initialsFallback": "ST",
+    "listLoading": "Loading staff list…",
+    "listError": "Could not load staff. Please try again.",
+    "listEmpty": "No bookable staff at this branch yet.",
+    "noBookingSession": "No booking data yet. Add services from a shop first.",
+    "browseShops": "Browse shops",
+    "listRetry": "Try again"
+  },
+  "stepCalendar": {
+    "checkAvailability": "Check availability",
+    "chooseTimeHeading": "Choose a time",
+    "emptySlots": "No time slots are available for this part of the day.",
+    "calendarGridAria": "Choose a date in the calendar",
+    "period": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    }
+  },
+  "stepInformation": {
+    "phoneLabel": "Phone number",
+    "firstNameLabel": "First name",
+    "lastNameLabel": "Last name",
+    "emailLabel": "Email",
+    "noteLabel": "Notes",
+    "ruleContact": "Phone number is required; email is optional.",
+    "ruleName": "Provide at least one: first name or last name.",
+    "title": "Confirm your appointment",
+    "nextLabel": "Confirm",
+    "errorName": "Please enter your name",
+    "errorPhone": "Please enter your phone number",
+    "errorEmail": "Please enter a valid email",
+    "errorBookingFailed": "Booking failed"
+  },
+  "stepSuccess": {
+    "title": "Booking successful!",
+    "subtitleLead": "Use the QR code to check in. ",
+    "subtitleDownloadCta": "Tap to download",
+    "checkInQrAria": "Appointment check-in QR code",
+    "qrDialogDescription": "This QR encodes your check-in link with your booking code. Enlarged for easier scanning.",
+    "bookingCodeLabel": "Booking code",
+    "appointmentTimeLabel": "Appointment time",
+    "staffLabel": "Staff member",
+    "appointmentStatusLabel": "Appointment status",
+    "appointmentStatusPending": "Pending confirmation",
+    "appointmentTimeMissing": "—",
+    "staffNameMissing": "—",
+    "backToShop": "Back to shop",
+    "manageAppointments": "Manage appointments",
+    "manageAppointmentsLoading": "Checking…",
+    "manageAppointmentsMissingEmail": "No booking email on file. Please sign in or register on your profile page."
+  },
+  "qrCheckIn": {
+    "title": "Appointment check-in",
+    "description": "Show this QR code at reception to check in. Your booking code is below for reference.",
+    "invalidTitle": "Invalid link",
+    "invalidDescription": "The booking code in this URL is not in a valid format.",
+    "backHome": "Back to home"
+  },
+  "qrDetail": {
+    "pageTitle": "Appointment details",
+    "backHome": "Back to home",
+    "backToShop": "Back to shop",
+    "notFoundTitle": "Appointment not found",
+    "notFoundDescription": "This booking code does not exist or is no longer valid.",
+    "cancelledBanner": "This appointment has been cancelled. You can book again at the shop.",
+    "noShowBanner": "This appointment was marked as a no-show.",
+    "serviceMeta": "{duration} min · Qty {quantity} · {unitPrice}",
+    "serviceStaff": "Service staff",
+    "process": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "checkedIn": "Checked in",
+      "completed": "Completed"
+    },
+    "statusDescription": {
+      "pending_confirmation": "The shop is reviewing your booking request.",
+      "confirmed": "Your appointment is confirmed. Arrive on time and show this QR at reception.",
+      "checked_in": "You have checked in at reception. Please wait to be served.",
+      "in_progress": "You have checked in at reception. Please wait to be served.",
+      "checked_out": "Your visit session has ended.",
+      "completed": "Your appointment is complete. Thank you for visiting.",
+      "cancelled": "This appointment is no longer active.",
+      "no_show": "This appointment is no longer active."
+    },
+    "section": {
+      "appointment": "Appointment details",
+      "services": "Services",
+      "summary": "Summary"
+    },
+    "field": {
+      "branch": "Shop",
+      "time": "Appointment time",
+      "staff": "Staff member",
+      "checkInAt": "Check-in time",
+      "checkOutAt": "Check-out time",
+      "total": "Total",
+      "note": "Notes",
+      "voucher": "Voucher code"
+    },
+    "accessDialog": {
+      "title": "Confirm your contact",
+      "description": "Enter the phone number or email you used when booking to view details.",
+      "languageLabel": "Ngôn ngữ hiển thị",
+      "languageLabelSub": "Display language",
+      "inputLabel": "Phone number / Email",
+      "inputPlaceholder": "e.g. +84901234567 or email@example.com",
+      "contactMismatch": "This phone number or email does not match this appointment.",
+      "loadError": "Could not load appointment details. Please try again.",
+      "submitting": "Verifying…",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "cancelDialog": {
+      "title": "Cancel appointment",
+      "content": "Are you sure you want to cancel this appointment?",
+      "no": "No",
+      "confirm": "Cancel appointment"
+    },
+    "cancelSuccess": "Appointment cancelled",
+    "cancelError": "Could not cancel this appointment"
+  },
+  "steps": {
+    "service": "Service",
+    "staff": "Staff",
+    "calendar": "Schedule",
+    "information": "Information"
+  },
+  "shell": {
+    "headerAria": "Booking header",
+    "footerAria": "Booking summary and actions",
+    "back": "Back",
+    "totalLabelBase": "Total",
+    "totalServicesCountEnOne": "(1 service)",
+    "totalServicesCountEnMany": "({count} services)",
+    "durationLabel": "Time:",
+    "timeBookLabel": "Appointment:",
+    "continue": "Continue",
+    "complete": "Complete",
+    "completeSubmitting": "Submitting…",
+    "summaryTotalPlaceholder": "1,000,000 VND",
+    "summaryDurationPlaceholder": "30 min",
+    "summaryTimeBookPlaceholder": "14:30 15/05/2026"
+  },
+  "datePickerDialog": {
+    "title": "Preferred time",
+    "closeAria": "Close",
+    "prevMonthAria": "Previous month",
+    "nextMonthAria": "Next month",
+    "confirmBooking": "Book appointment",
+    "monthYearDisplay": "{monthName}, {year}"
+  }
+}

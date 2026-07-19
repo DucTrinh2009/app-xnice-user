@@ -59,7 +59,7 @@ class _ServiceFilterSheetState extends ConsumerState<ServiceFilterSheet> {
                 error: (e, _) => Text('Lỗi: $e'),
                 data:
                     (provinces) => DropdownButtonFormField<String?>(
-                      initialValue: _provinceId,
+                      value: _provinceId,
                       decoration: const InputDecoration(
                         labelText: 'Tỉnh/thành',
                       ),
@@ -80,7 +80,7 @@ class _ServiceFilterSheetState extends ConsumerState<ServiceFilterSheet> {
               ),
               const SizedBox(height: 12),
               DropdownButtonFormField<String>(
-                initialValue: _sortBy,
+                value: _sortBy,
                 decoration: const InputDecoration(labelText: 'Sắp xếp'),
                 items: const [
                   DropdownMenuItem(
@@ -100,7 +100,7 @@ class _ServiceFilterSheetState extends ConsumerState<ServiceFilterSheet> {
               ),
               const SizedBox(height: 12),
               DropdownButtonFormField<int?>(
-                initialValue: _minPrice,
+                value: _minPrice,
                 decoration: const InputDecoration(labelText: 'Giá từ'),
                 items:
                     _priceSteps
@@ -117,7 +117,7 @@ class _ServiceFilterSheetState extends ConsumerState<ServiceFilterSheet> {
               ),
               const SizedBox(height: 12),
               DropdownButtonFormField<int?>(
-                initialValue: _maxPrice,
+                value: _maxPrice,
                 decoration: const InputDecoration(labelText: 'Giá đến'),
                 items:
                     _priceSteps

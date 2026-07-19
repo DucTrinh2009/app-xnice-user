@@ -1,0 +1,1 @@
+ C:\\Users\\Thinkpad\\projects\\OnNice\\xNiceUserApp\\.dart_tool\\flutter_build\\65d16da18509d8be4c4f155e4a404fcb\\native_assets.json: 

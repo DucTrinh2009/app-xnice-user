@@ -1,0 +1,181 @@
+{
+  "anonymousTokenFailed": "Không lấy được phiên ẩn danh. Vui lòng kiểm tra mạng và thử lại.",
+  "bookingWebInsertBranchIdInvalid": "Thông tin chi nhánh không hợp lệ. Vui lòng chọn lại cửa hàng.",
+  "bookingWebInsertTimeBookInvalid": "Vui lòng chọn ngày và giờ hợp lệ trước khi hoàn tất.",
+  "bookingWebInsertServicesMissing": "Vui lòng chọn ít nhất một dịch vụ.",
+  "bookingWebInsertCustomerIncomplete": "Vui lòng nhập số điện thoại và tên hoặc họ.",
+  "bookingWebInsertTooManyServices": "Tối đa 20 dịch vụ mỗi lịch. Vui lòng bớt dịch vụ.",
+  "bookingWebInsertPayloadInvalid": "Dữ liệu đặt lịch chưa đủ hoặc không hợp lệ.",
+  "bookingWebInsertTokenMissing": "Không có phiên đặt lịch. Vui lòng tải lại trang và thử lại.",
+  "bookingWebInsertNetworkError": "Không gửi được yêu cầu. Vui lòng kiểm tra mạng và thử lại.",
+  "bookingWebInsertApiMessageMissing": "Đặt lịch không thành công. Vui lòng thử lại.",
+  "status": {
+    "pending": "Cho xac nhan",
+    "confirmed": "Da xac nhan",
+    "cancelled": "Da huy"
+  },
+  "stepService": {
+    "sectionTitle": "Dịch vụ đặt hẹn",
+    "addService": "Thêm dịch vụ",
+    "removeServiceAria": "Xóa dịch vụ {name}",
+    "emptyBookedList": "Chưa có dịch vụ trong lịch. Chọn \"Thêm dịch vụ\" để thêm từ cửa hàng đang đặt, hoặc tới danh sách cửa hàng nếu bạn chưa chọn chi nhánh."
+  },
+  "stepStaff": {
+    "sectionTitle": "Chọn nhân viên",
+    "sectionDescription": "Mỗi lịch hẹn chỉ chọn 1 nhân viên phục vụ.",
+    "selectStaffAria": "Chọn nhân viên {name}",
+    "selectAnyStaffAria": "Chọn nhân viên bất kỳ hoặc chọn sau",
+    "anyStaffLabel": "Nhân viên bất kỳ",
+    "anyStaffSubtitle": "Chọn nhân viên sau",
+    "initialsFallback": "NV",
+    "listLoading": "Đang tải danh sách nhân viên…",
+    "listError": "Không tải được danh sách nhân viên. Vui lòng thử lại.",
+    "listEmpty": "Hiện chưa có nhân viên nhận đặt lịch tại chi nhánh này.",
+    "noBookingSession": "Chưa có thông tin đặt lịch. Vui lòng chọn dịch vụ từ cửa hàng.",
+    "browseShops": "Tới danh sách cửa hàng",
+    "listRetry": "Thử lại"
+  },
+  "stepCalendar": {
+    "checkAvailability": "Kiểm tra tính khả dụng",
+    "chooseTimeHeading": "Chọn giờ",
+    "emptySlots": "Chưa có khung giờ khả dụng cho buổi này.",
+    "calendarGridAria": "Chọn ngày trong lịch",
+    "period": {
+      "morning": "Sáng",
+      "afternoon": "Chiều",
+      "evening": "Tối"
+    }
+  },
+  "stepInformation": {
+    "phoneLabel": "Số điện thoại",
+    "firstNameLabel": "Tên",
+    "lastNameLabel": "Họ",
+    "emailLabel": "Email",
+    "noteLabel": "Ghi chú",
+    "ruleContact": "Số điện thoại là bắt buộc; email là tuỳ chọn.",
+    "ruleName": "Cần ít nhất một: tên hoặc họ.",
+    "title": "Xác nhận đặt lịch",
+    "nextLabel": "Xác nhận",
+    "errorName": "Vui lòng nhập họ tên",
+    "errorPhone": "Vui lòng nhập số điện thoại",
+    "errorEmail": "Vui lòng nhập email hợp lệ",
+    "errorBookingFailed": "Đặt lịch thất bại"
+  },
+  "stepSuccess": {
+    "title": "Đặt lịch thành công!",
+    "subtitleLead": "Dùng mã QR để check in. ",
+    "subtitleDownloadCta": "Bấm vào để tải xuống",
+    "checkInQrAria": "Mã QR check-in lịch hẹn",
+    "qrDialogDescription": "Mã QR chứa liên kết check-in với mã đặt lịch của bạn. Phóng to để quét dễ hơn.",
+    "bookingCodeLabel": "Mã lịch hẹn",
+    "appointmentTimeLabel": "Thời gian hẹn",
+    "staffLabel": "Nhân viên phục vụ",
+    "appointmentStatusLabel": "Trạng thái lịch hẹn",
+    "appointmentStatusPending": "Chờ xác nhận",
+    "appointmentTimeMissing": "—",
+    "staffNameMissing": "—",
+    "backToShop": "Quay lại shop",
+    "manageAppointments": "Quản lý lịch hẹn",
+    "manageAppointmentsLoading": "Đang kiểm tra…",
+    "manageAppointmentsMissingEmail": "Không có email đặt lịch. Vui lòng đăng nhập hoặc đăng ký tại trang cá nhân."
+  },
+  "qrCheckIn": {
+    "title": "Mã check-in lịch hẹn",
+    "description": "Đưa mã QR này cho lễ tân để check-in. Mã lịch hẹn bên dưới để đối chiếu.",
+    "invalidTitle": "Liên kết không hợp lệ",
+    "invalidDescription": "Mã đặt lịch trong đường dẫn không đúng định dạng.",
+    "backHome": "Về trang chủ"
+  },
+  "qrDetail": {
+    "pageTitle": "Chi tiết lịch hẹn",
+    "backHome": "Về trang chủ",
+    "backToShop": "Quay lại cửa hàng",
+    "notFoundTitle": "Không tìm thấy lịch hẹn",
+    "notFoundDescription": "Mã lịch hẹn không tồn tại hoặc đã hết hiệu lực.",
+    "cancelledBanner": "Lịch hẹn này đã bị hủy. Bạn có thể đặt lịch mới tại cửa hàng.",
+    "noShowBanner": "Lịch hẹn được ghi nhận là khách không đến.",
+    "serviceMeta": "{duration} phút · SL {quantity} · {unitPrice}",
+    "serviceStaff": "Nhân viên phục vụ",
+    "process": {
+      "pending": "Chờ xác nhận",
+      "confirmed": "Đã xác nhận",
+      "checkedIn": "Đã check-in",
+      "completed": "Hoàn thành"
+    },
+    "statusDescription": {
+      "pending_confirmation": "Cửa hàng đang xem xét yêu cầu đặt lịch của bạn.",
+      "confirmed": "Lịch hẹn đã được xác nhận. Hãy đến đúng giờ và đưa mã QR cho lễ tân.",
+      "checked_in": "Bạn đã check-in tại quầy. Vui lòng chờ được phục vụ.",
+      "in_progress": "Bạn đã check-in tại quầy. Vui lòng chờ được phục vụ.",
+      "checked_out": "Phiên dịch vụ đã kết thúc.",
+      "completed": "Lịch hẹn đã hoàn tất. Cảm ơn bạn đã sử dụng dịch vụ.",
+      "cancelled": "Lịch hẹn không còn hiệu lực.",
+      "no_show": "Lịch hẹn không còn hiệu lực."
+    },
+    "section": {
+      "appointment": "Thông tin lịch hẹn",
+      "services": "Dịch vụ",
+      "summary": "Tóm tắt"
+    },
+    "field": {
+      "branch": "Cửa hàng",
+      "time": "Thời gian hẹn",
+      "staff": "Nhân viên phục vụ",
+      "checkInAt": "Thời gian check-in",
+      "checkOutAt": "Thời gian check-out",
+      "total": "Tổng cộng",
+      "note": "Ghi chú",
+      "voucher": "Mã ưu đãi"
+    },
+    "accessDialog": {
+      "title": "Xác nhận liên hệ",
+      "description": "Nhập số điện thoại hoặc email đã dùng khi đặt lịch để xem chi tiết.",
+      "languageLabel": "Ngôn ngữ hiển thị",
+      "languageLabelSub": "Display language",
+      "inputLabel": "Số điện thoại / Email",
+      "inputPlaceholder": "Ví dụ: 0901234567 hoặc email@example.com",
+      "contactMismatch": "Số điện thoại hoặc email không khớp với lịch hẹn này.",
+      "loadError": "Không thể tải thông tin lịch. Vui lòng thử lại.",
+      "submitting": "Đang xác minh…",
+      "cancel": "Hủy",
+      "confirm": "Xác nhận"
+    },
+    "cancelDialog": {
+      "title": "Hủy lịch hẹn",
+      "content": "Bạn có chắc muốn hủy lịch hẹn này?",
+      "no": "Không",
+      "confirm": "Hủy lịch"
+    },
+    "cancelSuccess": "Đã hủy lịch hẹn",
+    "cancelError": "Không hủy được lịch hẹn"
+  },
+  "steps": {
+    "service": "Dịch vụ",
+    "staff": "Nhân viên",
+    "calendar": "Lịch hẹn",
+    "information": "Thông tin"
+  },
+  "shell": {
+    "headerAria": "Tiêu đề đặt lịch",
+    "footerAria": "Tóm tắt và thao tác đặt lịch",
+    "back": "Quay lại",
+    "totalLabelBase": "Tổng",
+    "totalServicesCountVi": "({count} dịch vụ)",
+    "durationLabel": "Thời gian:",
+    "timeBookLabel": "Ngày đặt:",
+    "continue": "Tiếp tục",
+    "complete": "Hoàn thành",
+    "completeSubmitting": "Đang gửi…",
+    "summaryTotalPlaceholder": "1.000.000 vnđ",
+    "summaryDurationPlaceholder": "30 phút",
+    "summaryTimeBookPlaceholder": "14:30 15/05/2026"
+  },
+  "datePickerDialog": {
+    "title": "Thời gian mong muốn",
+    "closeAria": "Đóng",
+    "prevMonthAria": "Tháng trước",
+    "nextMonthAria": "Tháng sau",
+    "confirmBooking": "Đặt lịch",
+    "monthYearDisplay": "Tháng {month}, {year}"
+  }
+}

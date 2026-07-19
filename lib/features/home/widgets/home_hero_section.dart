@@ -223,7 +223,7 @@ class _SearchCard extends StatelessWidget {
                 child: _SearchField(
                   icon: Icons.access_time_rounded,
                   placeholder: _todayLabel(),
-                  onTap: () => showXNiceToast(context, 'TODO: date picker'),
+                  onTap: () => showXNiceToast(context, 'Tính năng đang được phát triển'),
                 ),
               ),
             ],

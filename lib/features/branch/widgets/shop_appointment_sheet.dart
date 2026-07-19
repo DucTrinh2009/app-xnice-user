@@ -9,9 +9,6 @@ import '../../booking/providers/booking_session_provider.dart';
 import '../models/branch_detail_models.dart';
 import '../models/branch_service_list_models.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
-
 class ShopAppointmentSheet extends ConsumerStatefulWidget {
   const ShopAppointmentSheet({
     super.key,
@@ -216,12 +213,12 @@ class _ShopAppointmentSheetState extends ConsumerState<ShopAppointmentSheet> {
                           return Container(
                             margin: const EdgeInsets.only(bottom: 8),
                             decoration: BoxDecoration(
-                              color: selected ? _xniceCyanSoft : Colors.white,
+                              color: selected ? AppColors.brandSoft : Colors.white,
                               borderRadius: BorderRadius.circular(18),
                               border: Border.all(
                                 color:
                                     selected
-                                        ? _xniceCyan
+                                        ? AppColors.brand
                                         : AppColors.navy.withValues(
                                           alpha: 0.06,
                                         ),
@@ -229,7 +226,7 @@ class _ShopAppointmentSheetState extends ConsumerState<ShopAppointmentSheet> {
                             ),
                             child: CheckboxListTile(
                               value: selected,
-                              activeColor: _xniceCyan,
+                              activeColor: AppColors.brand,
                               onChanged:
                                   item.isOnlineBookable
                                       ? (v) => _toggle(item.id, v)
@@ -274,8 +271,11 @@ class _ShopAppointmentSheetState extends ConsumerState<ShopAppointmentSheet> {
                         ),
                         FilledButton(
                           style: FilledButton.styleFrom(
-                            backgroundColor: _xniceCyan,
+                            backgroundColor: AppColors.accent,
                             foregroundColor: Colors.white,
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(12),
+                            ),
                           ),
                           onPressed: _selected.isEmpty ? null : _startBooking,
                           child: const Text('Đặt lịch'),

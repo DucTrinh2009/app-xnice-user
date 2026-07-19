@@ -5,7 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/xnice/xnice_sheets.dart';
 import '../../../core/widgets/xnice/xnice_toast.dart';
-import '../mock/xnice_home_mock_data.dart';
 import '../providers/home_providers.dart';
 import '../widgets/home_hero_section.dart';
 import '../widgets/home_content_section_registry.dart';
@@ -23,7 +22,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
   final ScrollController _scrollController = ScrollController();
   final ValueNotifier<bool> _showCompactSearch = ValueNotifier(false);
 
-  String _city = XNiceHomeMockData.city;
+  String _city = 'TP. Hồ Chí Minh';
   String? _searchQuery;
   bool _didUnfocusOnCurrentScroll = false;
 
@@ -92,8 +91,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     final blocks = ref.watch(homeContentBlocksProvider).valueOrNull ?? const [];
     final actions = HomeSectionActions(
       onServiceTap: () => _openSearchSheet(quickKeywords),
-      onDateTap: () => showXNiceToast(context, 'TODO: date picker'),
-      onTimeTap: () => showXNiceToast(context, 'TODO: time picker'),
+      onDateTap: () => showXNiceToast(context, 'Tính năng đang được phát triển'),
+      onTimeTap: () => showXNiceToast(context, 'Tính năng đang được phát triển'),
       onStaffTap: () => context.push('/search?tab=staff'),
       onSubmit: () => context.push('/search'),
       quickKeywords: quickKeywords,

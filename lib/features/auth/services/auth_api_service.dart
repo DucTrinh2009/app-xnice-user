@@ -17,6 +17,34 @@ class AuthApiService {
   final Dio _dio;
   final CustomerSessionStorage _sessionStorage;
 
+  Future<AnonymousTokenResult> getAnonymousToken() async {
+    try {
+      final envelope = await postEnvelope<Map<String, dynamic>>(
+        _dio,
+        AuthApiPaths.anonymousToken,
+        data: {'accountType': 'customer'},
+        resultParser: (json) => requireJsonMap(json, field: 'resultObj'),
+      );
+      return AnonymousTokenResult.fromJson(unwrapResultObj(envelope));
+    } on DioException catch (e) {
+      throw toApiException(e);
+    }
+  }
+
+  Future<AccountCheckResult> checkAccount(String email) async {
+    try {
+      final envelope = await postEnvelope<Map<String, dynamic>>(
+        _dio,
+        AuthApiPaths.accountCheck,
+        data: AccountCheckRequest(email: email).toJson(),
+        resultParser: (json) => requireJsonMap(json, field: 'resultObj'),
+      );
+      return AccountCheckResult.fromJson(unwrapResultObj(envelope));
+    } on DioException catch (e) {
+      throw toApiException(e);
+    }
+  }
+
   Future<OtpSendResult> sendOtp({
     required String email,
     required String purpose,

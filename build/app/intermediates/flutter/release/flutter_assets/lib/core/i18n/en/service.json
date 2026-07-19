@@ -1,0 +1,28 @@
+{
+  "service": {
+    "listTotalServicesLabel": "Total services",
+    "groupPageBreadcrumbAria": "Service category navigation",
+    "listFilterServicesAria": "Filter services",
+    "listLoadMore": "Load more",
+    "listLoadingMore": "Loading...",
+    "listEmpty": "No matching services yet.",
+    "listErrorFallback": "Could not load the list. Please try again.",
+    "listRetry": "Retry",
+    "filterDialogTitle": "Filter services",
+    "filterDialogDescription": "Choose region, price range, and sort order.",
+    "filterDialogClose": "Close filter",
+    "filterRegionTitle": "Region",
+    "filterPriceRangeTitle": "Price range",
+    "filterMinPriceLabel": "From",
+    "filterMaxPriceLabel": "To",
+    "filterMinPricePlaceholder": "0",
+    "filterMaxPricePlaceholder": "No limit",
+    "filterSortTitle": "Sort by",
+    "filterSortViews": "Views",
+    "filterSortBookings": "Bookings",
+    "filterSortLikes": "Likes",
+    "filterPriceUnlimited": "No limit",
+    "filterApply": "Apply",
+    "filterReset": "Reset"
+  }
+}

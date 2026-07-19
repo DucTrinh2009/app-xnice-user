@@ -11,9 +11,6 @@ import '../models/onice_book_models.dart';
 import '../providers/booking_session_provider.dart';
 import '../widgets/booking_step_scaffold.dart';
 
-const _xniceCyan = Color(0xFF00B8D9);
-const _xniceCyanSoft = Color(0xFFE6F9FC);
-
 class BookingStaffStepScreen extends ConsumerStatefulWidget {
   const BookingStaffStepScreen({super.key});
 
@@ -125,10 +122,10 @@ class _BookingStaffStepScreenState
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
       decoration: BoxDecoration(
-        color: selected ? _xniceCyanSoft : Colors.white,
+        color: selected ? AppColors.brandSoft : Colors.white,
         borderRadius: BorderRadius.circular(18),
         border: Border.all(
-          color: selected ? _xniceCyan : AppColors.navy.withValues(alpha: 0.08),
+          color: selected ? AppColors.brand : AppColors.navy.withValues(alpha: 0.08),
         ),
         boxShadow: [
           BoxShadow(
@@ -141,7 +138,7 @@ class _BookingStaffStepScreenState
       child: ListTile(
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
         leading: CircleAvatar(
-          backgroundColor: selected ? _xniceCyan : _xniceCyanSoft,
+          backgroundColor: selected ? AppColors.brand : AppColors.brandSoft,
           foregroundColor: selected ? Colors.white : AppColors.navy,
           backgroundImage: avatarUrl != null ? NetworkImage(avatarUrl) : null,
           child: avatarUrl == null ? const Icon(Icons.person) : null,
@@ -157,7 +154,7 @@ class _BookingStaffStepScreenState
                 )
                 : null,
         trailing:
-            selected ? const Icon(Icons.check_circle, color: _xniceCyan) : null,
+            selected ? const Icon(Icons.check_circle, color: AppColors.brand) : null,
         onTap: () => setState(() => _selectedId = id),
       ),
     );
